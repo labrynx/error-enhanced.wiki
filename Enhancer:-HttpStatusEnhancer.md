@@ -4,16 +4,18 @@ The `HttpStatusEnhancer` class is designed to augment error objects with HTTP-sp
 
 ## Properties
 
-- **`_httpStatusCode`**: HTTP Status Code, default is `-1`.
-- **`_url`**: URL where the error occurred, default is an empty string.
-- **`_httpMethod`**: HTTP Method used (GET, POST, etc.), default is an empty string.
-- **`_requestHeaders`**: HTTP request headers, default is an empty object.
-- **`_responseHeaders`**: HTTP response headers, default is an empty object.
-- **`_queryParams`**: Query parameters in the URL, default is an empty object.
-- **`_requestBody`**: Body of the HTTP request, default is `null`.
-- **`_responseBody`**: Body of the HTTP response, default is `null`.
-- **`_clientIp`**: Client's IP address, default is an empty string.
-- **`_latency`**: Latency in milliseconds, default is `-1`.
+| Property          | Description                                                     |
+|-------------------|-----------------------------------------------------------------|
+| `httpStatusCode`  | HTTP Status Code, default is `-1`.                              |
+| `url`             | URL where the error occurred, default is an empty string.       |
+| `httpMethod`      | HTTP Method used (GET, POST, etc.), default is an empty string. |
+| `requestHeaders`  | HTTP request headers, default is an empty object.               |
+| `responseHeaders` | HTTP response headers, default is an empty object.              |
+| `queryParams`     | Query parameters in the URL, default is an empty object.        |
+| `requestBody`     | Body of the HTTP request, default is `null`.                    |
+| `responseBody`    | Body of the HTTP response, default is `null`.                   |
+| `clientIp`        | Client's IP address, default is an empty string.                |
+| `latency`         | Latency in milliseconds, default is `-1`.                       |
 
 ## Methods
 
