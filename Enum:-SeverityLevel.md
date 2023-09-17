@@ -21,8 +21,4 @@ const severity = SeverityLevel.HIGH;
 | `HIGH`    | High-impact errors affecting critical functionalities but not halting the entire system.|
 | `CRITICAL`| Critical-impact errors that demand immediate attention and may cause system outages.|
 
-## Dependencies
-
-None.
-
 ---
