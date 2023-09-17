@@ -1,0 +1,6 @@
+- **Documentation Version**: 1.0.0
+- **Last Updated**: September 18, 2023
+- **License**: MIT
+- **Repository**: [GitHub Repository](https://github.com/labrynx/error-enhanced)
+- **Issue Tracker**: [GitHub Issues](https://github.com/labrynx/error-enhanced/issues)
+- **Contact**: [Contact Us](mailto:github@labrynx.com)
