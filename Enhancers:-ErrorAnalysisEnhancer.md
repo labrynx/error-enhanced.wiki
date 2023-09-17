@@ -1,4 +1,4 @@
-*File: [`error-analysis.enhancer.ts`](https://github.com/labrynx/error-enhanced/blob/main/src/lib/tools/enhancers/error-analysis.enhancer.ts)*
+*File: [`error-analysis.enhancer.ts`](https://github.com/labrynx/error-enhanced/blob/main/src/lib/enhancers/error-analysis.enhancer.ts)*
 
 ## Overview
 

@@ -1,4 +1,4 @@
-*File: [`identifiers.interface.ts`](https://github.com/labrynx/error-enhanced/blob/main/src/lib/tools/interfaces/identifiers.interface.ts)*
+*File: [`identifiers.interface.ts`](https://github.com/labrynx/error-enhanced/blob/main/src/lib/interfaces/identifiers.interface.ts)*
 
 ## Introduction
 

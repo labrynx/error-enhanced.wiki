@@ -1,4 +1,4 @@
-*File: [`http-status.interface.ts`](https://github.com/labrynx/error-enhanced/blob/main/src/lib/tools/interfaces/http-status.interface.ts)*
+*File: [`http-status.interface.ts`](https://github.com/labrynx/error-enhanced/blob/main/src/lib/interfaces/http-status.interface.ts)*
 
 ## Introduction
 

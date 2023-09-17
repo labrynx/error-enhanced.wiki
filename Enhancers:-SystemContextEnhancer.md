@@ -1,4 +1,4 @@
-*File: [`system-context.enhancer.ts`](https://github.com/labrynx/error-enhanced/blob/main/src/lib/tools/enhancers/system-context.enhancer.ts)*
+*File: [`system-context.enhancer.ts`](https://github.com/labrynx/error-enhanced/blob/main/src/lib/enhancers/system-context.enhancer.ts)*
 
 ## Overview
 

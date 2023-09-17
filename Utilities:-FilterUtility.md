@@ -1,4 +1,4 @@
-*File: [`filter.utility.ts`](https://github.com/labrynx/error-enhanced/blob/main/src/lib/tools/utilities/filter.utility.ts)*
+*File: [`filter.utility.ts`](https://github.com/labrynx/error-enhanced/blob/main/src/lib/utilities/filter.utility.ts)*
 
 ## Overview
 

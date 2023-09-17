@@ -1,4 +1,4 @@
-*File: [`system-context.interface.ts`](https://github.com/labrynx/error-enhanced/blob/main/src/lib/tools/interfaces/system-context.interface.ts)*
+*File: [`system-context.interface.ts`](https://github.com/labrynx/error-enhanced/blob/main/src/lib/interfaces/system-context.interface.ts)*
 
 ## Introduction
 

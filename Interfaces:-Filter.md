@@ -1,4 +1,4 @@
-*File: [`filter.interface.ts`](https://github.com/labrynx/error-enhanced/blob/main/src/lib/tools/interfaces/filter.interface.ts)*
+*File: [`filter.interface.ts`](https://github.com/labrynx/error-enhanced/blob/main/src/lib/interfaces/filter.interface.ts)*
 
 ## Introduction
 

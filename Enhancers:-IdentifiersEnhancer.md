@@ -1,4 +1,4 @@
-*File: [`identifiers.enhancer.ts`](https://github.com/labrynx/error-enhanced/blob/main/src/lib/tools/enhancers/identifiers.enhancer.ts)*
+*File: [`identifiers.enhancer.ts`](https://github.com/labrynx/error-enhanced/blob/main/src/lib/enhancers/identifiers.enhancer.ts)*
 
 ## Overview
 

@@ -1,4 +1,4 @@
-*File: [`user-info.interface.ts`](https://github.com/labrynx/error-enhanced/blob/main/src/lib/tools/interfaces/user-info.interface.ts)*
+*File: [`user-info.interface.ts`](https://github.com/labrynx/error-enhanced/blob/main/src/lib/interfaces/user-info.interface.ts)*
 
 ## Introduction
 

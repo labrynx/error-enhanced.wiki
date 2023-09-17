@@ -1,4 +1,4 @@
-*File: [`user-info.enhancer.ts`](https://github.com/labrynx/error-enhanced/blob/main/src/lib/tools/enhancers/user-info.enhancer.ts)*
+*File: [`user-info.enhancer.ts`](https://github.com/labrynx/error-enhanced/blob/main/src/lib/enhancers/user-info.enhancer.ts)*
 
 ## Overview
 

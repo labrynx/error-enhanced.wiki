@@ -1,4 +1,4 @@
-*File: [`error-analysis.interface.ts`](https://github.com/labrynx/error-enhanced/blob/main/src/lib/tools/interfaces/error-analysis.interface.ts)*
+*File: [`error-analysis.interface.ts`](https://github.com/labrynx/error-enhanced/blob/main/src/lib/interfaces/error-analysis.interface.ts)*
 
 ## Introduction
 

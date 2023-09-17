@@ -1,4 +1,4 @@
-*File: [`serializers.interface.ts`](https://github.com/labrynx/error-enhanced/blob/main/src/lib/tools/interfaces/serializers.interface.ts)*
+*File: [`serializers.interface.ts`](https://github.com/labrynx/error-enhanced/blob/main/src/lib/interfaces/serializers.interface.ts)*
 
 ## Introduction
 
