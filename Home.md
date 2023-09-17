@@ -22,48 +22,40 @@ npm install error-enhanced
 
 ### IdentifiersEnhancer
 
-Enriches error objects with unique identifiers and other contextual information. [Read more](IdentifiersEnhancer.md)
+Enriches error objects with unique identifiers and other contextual information. [Read more](IdentifiersEnhancer)
 
 ### SystemContextEnhancer
 
-Adds system-level context to error objects. [Read more](SystemContextEnhancer.md)
+Adds system-level context to error objects. [Read more](SystemContextEnhancer)
 
 ### UserInfoEnhancer
 
-Includes user-related information in error objects. [Read more](UserInfoEnhancer.md)
+Includes user-related information in error objects. [Read more](UserInfoEnhancer)
 
 ### HttpStatusEnhancer
 
-Incorporates HTTP request-related details to error objects. [Read more](HttpStatusEnhancer.md)
+Incorporates HTTP request-related details to error objects. [Read more](HttpStatusEnhancer)
 
 ### ErrorAnalysisEnhancer
 
-Offers a detailed analysis of error origins, like file, line, and column. [Read more](ErrorAnalysisEnhancer.md)
+Offers a detailed analysis of error origins, like file, line, and column. [Read more](ErrorAnalysisEnhancer)
 
 ## Utilities
 
 ### FilterUtility
 
-Filters out unused properties from the error object. [Read more](FilterUtility.md)
+Filters out unused properties from the error object. [Read more](FilterUtility)
 
 ### SerializersUtility
 
-Provides methods to serialize error objects into various formats such as JSON, CSV, XML, and YAML. [Read more](SerializersUtility.md)
+Provides methods to serialize error objects into various formats such as JSON, CSV, XML, and YAML. [Read more](SerializersUtility)
 
 ## Example Usage
 
-Step-by-step guide to create an enriched error object, using all the available features and utilities. [Read more](ExampleUsage.md)
+Step-by-step guide to create an enriched error object, using all the available features and utilities. [Read more](ExampleUsage)
 
 ## Full Example
 
 For a complete example, check out the [examples folder](https://github.com/labrynx/error-enhanced/tree/main/examples).
-
-## Contributing
-
-Interested in contributing? Please check our [Contributing Guidelines](CONTRIBUTING.md).
-
-## Changelog
-
-For a detailed list of changes, please refer to [CHANGELOG.md](CHANGELOG.md).
 
 ---
