@@ -20,10 +20,6 @@ npm install error-enhanced
 
 ## Enhancers
 
-Por supuesto, aquí tienes las tablas separadas para "Enhancers" y "Utilities", con las dos columnas de la derecha:
-
-### Enhancers
-
 | Enhancer                                    | Description                                                                                     |
 |:-------------------------------------------:|-------------------------------------------------------------------------------------------------|
 | [IdentifiersEnhancer](identifiersenhancer) | Enriches error objects with unique identifiers and other contextual information.                |
