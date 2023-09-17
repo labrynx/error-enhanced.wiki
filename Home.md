@@ -26,18 +26,18 @@ Por supuesto, aquí tienes las tablas separadas para "Enhancers" y "Utilities", 
 
 | Enhancer                                    | Description                                                                                     |
 |:-------------------------------------------:|-------------------------------------------------------------------------------------------------|
-| [IdentifiersEnhancer](#identifiersenhancer) | Enriches error objects with unique identifiers and other contextual information.                |
-| [SystemContextEnhancer](#systemcontextenhancer) | Adds system-level context to error objects.                                                      |
-| [UserInfoEnhancer](#userinfoenhancer)       | Includes user-related information in error objects.                                              |
-| [HttpStatusEnhancer](#httpstatusenhancer)   | Incorporates HTTP request-related details to error objects.                                      |
-| [ErrorAnalysisEnhancer](#erroranalysisenhancer) | Offers a detailed analysis of error origins, like file, line, and column.                        |
+| [IdentifiersEnhancer](identifiersenhancer) | Enriches error objects with unique identifiers and other contextual information.                |
+| [SystemContextEnhancer](systemcontextenhancer) | Adds system-level context to error objects.                                                      |
+| [UserInfoEnhancer](userinfoenhancer)       | Includes user-related information in error objects.                                              |
+| [HttpStatusEnhancer](httpstatusenhancer)   | Incorporates HTTP request-related details to error objects.                                      |
+| [ErrorAnalysisEnhancer](erroranalysisenhancer) | Offers a detailed analysis of error origins, like file, line, and column.                        |
 
 ## Utilities
 
 | Utility                                     | Description                                                                                     |
 |:-------------------------------------------:|-------------------------------------------------------------------------------------------------|
-| [FilterUtility](#filterutility)             | Filters out unused properties from the error object.                                             |
-| [SerializersUtility](#serializersutility)   | Provides methods to serialize error objects into various formats such as JSON, CSV, XML, and YAML.|
+| [FilterUtility](filterutility)             | Filters out unused properties from the error object.                                             |
+| [SerializersUtility](serializersutility)   | Provides methods to serialize error objects into various formats such as JSON, CSV, XML, and YAML.|
 
 ## Example Usage
 
