@@ -31,25 +31,4 @@ const cat = Category.NETWORK;
 | `INTERNAL`       | Errors related to internal app operations. |
 | `UNKNOWN`        | Errors that couldn't be categorized.      |
 
-## Dependencies
-
-None.
-
-## API Documentation
-
-Please refer to the inline comments above each enum member for detailed API documentation.
-
-## Quality Assurance
-
-- All unit tests must pass.
-- Code should be reviewed and adhere to coding standards.
-
-## Contributing
-
-For suggestions or bug reports, please create an issue or a pull request on the project repository.
-
-## License
-
-This module is licensed under the MIT License.
-
 ---
