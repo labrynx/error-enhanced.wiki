@@ -1,7 +1,3 @@
-## Table of Contents 
-
-[Overview](#overview) | [Installation](#installation) | [Features](#features) | [Enhancers](#enhancers) | [Utilities](#utilities) | [Example Usage](#example-usage) | [Full Example](#full-example) | [Contributing](#contributing) | [Changelog](#changelog)
-
 ## Overview
 
 Welcome to the wiki of `error-enhanced`, a TypeScript library designed to improve error handling in Node.js applications. This library provides a modular approach to enrich error objects with comprehensive metadata, helping developers debug, log, and enhance application robustness.
