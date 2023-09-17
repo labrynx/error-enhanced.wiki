@@ -4,13 +4,15 @@ The `IdentifiersEnhancer` class is a part of the `error-enhanced` library design
 
 ## Properties
 
-- **`_id`**: A unique identifier (UUID) for the error object, auto-generated upon instantiation.
-- **`_errorCode`**: A custom error code, default is `-1`.
-- **`_errorCodePrefix`**: A prefix for the error code, default is an empty string.
-- **`_errorDescription`**: A human-readable description of the error code, default is an empty string.
-- **`_timestamp`**: A Unix timestamp representing when the error object was instantiated, default is `-1`.
-- **`_severity`**: Severity level of the error, defaults to `SeverityLevel.MEDIUM`.
-- **`_category`**: Category to which the error belongs, defaults to `Category.UNKNOWN`.
+| Property            | Description                                                                            |
+|---------------------|----------------------------------------------------------------------------------------|
+| `_id`               | A unique identifier (UUID) for the error object, auto-generated upon instantiation.    |
+| `_errorCode`        | A custom error code, default is `-1`.                                                  |
+| `_errorCodePrefix`  | A prefix for the error code, default is an empty string.                               |
+| `_errorDescription` | A human-readable description of the error code, default is an empty string.            |
+| `_timestamp`        | A Unix timestamp representing when the error object was instantiated, default is `-1`. |
+| `_severity`         | Severity level of the error, defaults to `SeverityLevel.MEDIUM`.                       |
+| `category`          | Category to which the error belongs, defaults to `Category.UNKNOWN`.                   |
 
 ## Methods
 
