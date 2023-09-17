@@ -4,14 +4,16 @@ The `ErrorAnalysisEnhancer` class extends the capabilities of standard JavaScrip
 
 ## Properties
 
-- **`_originalError`**: Holds the original `Error` object. Defaults to `null`.
-- **`_fileInfo`**: The file where the error originated. Defaults to an empty string.
-- **`_lineNumber`**: The line number where the error occurred. Defaults to `-1`.
-- **`_columnNumber`**: The column number where the error occurred. Defaults to `-1`.
-- **`_functionName`**: The function where the error occurred. Defaults to an empty string.
-- **`_typeName`**: The type or class name involved in the error. Defaults to an empty string.
-- **`_methodName`**: The specific method where the error occurred. Defaults to an empty string.
-- **`_fullStack`**: The full stack trace of the error. Defaults to an empty array.
+| Property        | Description                                                                |
+|-----------------|----------------------------------------------------------------------------|
+| `originalError` | Holds the original `Error` object. Defaults to `null`.                     |
+| `fileInfo`      | The file where the error originated. Defaults to an empty string.          |
+| `lineNumber`    | The line number where the error occurred. Defaults to `-1`.                |
+| `columnNumber`  | The column number where the error occurred. Defaults to `-1`.              |
+| `functionName`  | The function where the error occurred. Defaults to an empty string.        |
+| `typeName`      | The type or class name involved in the error. Defaults to an empty string. |
+| `methodName`    | The specific method where the error occurred. Defaults to an empty string. |
+| `fullStack`     | The full stack trace of the error. Defaults to an empty array.             |
 
 ## Methods
 
