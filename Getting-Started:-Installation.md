@@ -9,7 +9,7 @@ Before you proceed with the installation, ensure you meet the following requirem
 
 ### Step 1: Install the Package
 
-To install the Error Enhanced package, open your terminal and run the following npm command:
+To install the `error-enhanced` package, open your terminal and run the following npm command:
 
 ```bash
 npm install @labrynx/error-enhanced

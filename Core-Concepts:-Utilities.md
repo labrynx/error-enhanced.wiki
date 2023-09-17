@@ -1,14 +1,14 @@
 ## Introduction
 
-Utilities in the Error Enhanced library are specialized helper classes designed to supplement the library's core functionalities. They provide a set of convenience methods for tasks such as error handling, data filtering, and object serialization.
+Utilities in the `error-enhanced` library are specialized helper classes designed to supplement the library's core functionalities. They provide a set of convenience methods for tasks such as error handling, data filtering, and object serialization.
 
 ## What Are Utilities?
 
-In the Error Enhanced ecosystem, Utilities function as supportive components that enhance various facets of error management. Unlike Enhancers, which augment the native Error object, Utilities offer discrete functionalities that can either complement enhanced error objects or operate independently.
+In the `error-enhanced` ecosystem, Utilities function as supportive components that enhance various facets of error management. Unlike Enhancers, which augment the native Error object, Utilities offer discrete functionalities that can either complement enhanced error objects or operate independently.
 
 ## Key Utility Classes
 
-The Error Enhanced library brings several utility classes to the table, each addressing a specific need:
+The `error-enhanced` library brings several utility classes to the table, each addressing a specific need:
 
 | Utility | Description |
 |---------|-------------|
@@ -47,7 +47,7 @@ console.log(serializedErrorChained);
 
 ## Conclusion
 
-Utilities are invaluable assets in the Error Enhanced library, simplifying otherwise complex operations and enabling efficient error management in your applications. 
+Utilities are invaluable assets in the `error-enhanced` library, simplifying otherwise complex operations and enabling efficient error management in your applications. 
 
 To delve further into each utility class, refer to their dedicated documentation for in-depth explanations and usage examples.
 

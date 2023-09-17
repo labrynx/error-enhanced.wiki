@@ -8,7 +8,7 @@ Enhancers are classes that implement specific interfaces to extend an Error obje
 
 ## Types of Enhancers
 
-Here are some of the most commonly used enhancers available in Error Enhanced:
+Here are some of the most commonly used enhancers available in `error-enhanced`:
 
 | Enhancer | Description |
 |----------|-------------|
@@ -46,7 +46,7 @@ error
 
 ## Conclusion
 
-Enhancers play a crucial role in the Error Enhanced library, offering a modular and flexible way to manage errors. Understanding how to use them effectively will allow you to leverage the library's full potential for error handling in your applications.
+Enhancers play a crucial role in the `error-enhanced` library, offering a modular and flexible way to manage errors. Understanding how to use them effectively will allow you to leverage the library's full potential for error handling in your applications.
 
 For more in-depth information, check out the individual pages for each enhancer.
 

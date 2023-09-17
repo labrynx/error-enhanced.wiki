@@ -2,7 +2,7 @@
 
 ## Introduction
 
-The `SystemContext` interface in Error Enhanced is designed to capture system-level information where the error occurred. This can include details about the operating environment, Node.js version, hostname, and more. Having this information readily available can aid in debugging and system monitoring.
+The `SystemContext` interface in `error-enhanced` is designed to capture system-level information where the error occurred. This can include details about the operating environment, Node.js version, hostname, and more. Having this information readily available can aid in debugging and system monitoring.
 
 ## Properties
 

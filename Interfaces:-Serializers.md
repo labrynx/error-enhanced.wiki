@@ -2,7 +2,7 @@
 
 ## Introduction
 
-The `Serializers` interface is a part of the Error Enhanced library and is designed to handle serialization of the enhanced error objects. Serialization is a crucial aspect, especially when you need to log these errors or send them across network calls. The interface provides multiple serialization formats including JSON, XML, CSV, and YAML.
+The `Serializers` interface is a part of the `error-enhanced` library and is designed to handle serialization of the enhanced error objects. Serialization is a crucial aspect, especially when you need to log these errors or send them across network calls. The interface provides multiple serialization formats including JSON, XML, CSV, and YAML.
 
 ## Methods
 

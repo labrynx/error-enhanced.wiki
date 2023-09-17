@@ -2,7 +2,7 @@
 
 ## Introduction
 
-The `ErrorAnalysis` interface is a key component of the Error Enhanced library. It aims to provide in-depth error analysis, capturing the original error, stack frames, and more. The detailed data gathered through this interface can be highly beneficial for debugging and root cause analysis.
+The `ErrorAnalysis` interface is a key component of the `error-enhanced` library. It aims to provide in-depth error analysis, capturing the original error, stack frames, and more. The detailed data gathered through this interface can be highly beneficial for debugging and root cause analysis.
 
 ## Properties
 

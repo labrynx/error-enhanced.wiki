@@ -1,10 +1,10 @@
 ## Introduction
 
-Enumerations (Enums) are a critical aspect of the Error Enhanced library. Enums help standardize the values for various properties like error categories, severity levels, HTTP methods, and status codes. Using enums ensures consistency across your application and makes it easier to manage and filter errors.
+Enumerations (Enums) are a critical aspect of the `error-enhanced` library. Enums help standardize the values for various properties like error categories, severity levels, HTTP methods, and status codes. Using enums ensures consistency across your application and makes it easier to manage and filter errors.
 
 ## Types of Enums
 
-Error Enhanced provides several enums to categorize and manage errors more effectively:
+`error-enhanced` provides several enums to categorize and manage errors more effectively:
 
 | Enum | Description |
 |------|-------------|
@@ -60,7 +60,7 @@ enum CustomCategory extends Category {
 
 ### Conclusion
 
-Enums in Error Enhanced offer a standardized yet flexible way to set properties like category, severity, and HTTP-related information. By utilizing enums, you can make your error handling more robust, consistent, maintainable, and extensible.
+Enums in `error-enhanced` offer a standardized yet flexible way to set properties like category, severity, and HTTP-related information. By utilizing enums, you can make your error handling more robust, consistent, maintainable, and extensible.
 
 For more in-depth information on each enum, you can check their individual pages.
 

@@ -1,10 +1,10 @@
 ## Introduction
 
-The Error Enhanced package offers a robust way to handle errors in TypeScript applications. A central feature of this package is the use of interfaces and a unified error type—`ErrorEnhancedType`. This type combines several interfaces to create a single, type-safe error object. This document aims to guide you through the role of interfaces and how they contribute to the creation of `ErrorEnhancedType`.
+The `error-enhanced` package offers a robust way to handle errors in TypeScript applications. A central feature of this package is the use of interfaces and a unified error type—`ErrorEnhancedType`. This type combines several interfaces to create a single, type-safe error object. This document aims to guide you through the role of interfaces and how they contribute to the creation of `ErrorEnhancedType`.
 
 ## Why Interfaces?
 
-Interfaces in Error Enhanced serve as the blueprint for these enhanced Error objects. They enforce type safety and consistency, allowing developers to understand the properties and methods available on each Error object. This is essential for writing robust and maintainable code.
+Interfaces in `error-enhanced` serve as the blueprint for these enhanced Error objects. They enforce type safety and consistency, allowing developers to understand the properties and methods available on each Error object. This is essential for writing robust and maintainable code.
 
 ## Available Interfaces
 
@@ -68,6 +68,6 @@ By doing so, you ensure that the `error` object will have all the properties and
 
 ## Conclusion
 
-The use of interfaces and the unified `ErrorEnhancedType` make Error Enhanced a robust and type-safe library for error management. Understanding these elements will help you effectively utilize the library and develop more maintainable and consistent code.
+The use of interfaces and the unified `ErrorEnhancedType` make `error-enhanced` a robust and type-safe library for error management. Understanding these elements will help you effectively utilize the library and develop more maintainable and consistent code.
 
 ---

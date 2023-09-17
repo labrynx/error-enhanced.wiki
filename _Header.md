@@ -1,1 +1,1 @@
-# Welcome to the Error Enhanced Project Wiki
+# Welcome to the `error-enhanced` Project Wiki

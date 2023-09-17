@@ -2,7 +2,7 @@
 
 ## Introduction
 
-The `HttpStatus` interface in Error Enhanced focuses on encapsulating HTTP-specific information related to the error. This includes the HTTP status code, URL, and HTTP method, among other properties. The interface allows for a detailed understanding of the error in the context of an HTTP request/response cycle.
+The `HttpStatus` interface in `error-enhanced` focuses on encapsulating HTTP-specific information related to the error. This includes the HTTP status code, URL, and HTTP method, among other properties. The interface allows for a detailed understanding of the error in the context of an HTTP request/response cycle.
 
 ## Properties
 
