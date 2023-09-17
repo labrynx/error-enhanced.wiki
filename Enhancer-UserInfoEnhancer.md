@@ -4,13 +4,15 @@ The `UserInfoEnhancer` class extends error objects with user-related metadata, p
 
 ## Properties
 
-- **`_user`**: User ID or username associated with the error, default is an empty string.
-- **`_sessionId`**: Session ID of the user, default is an empty string.
-- **`_roles`**: Array of roles or permissions, default is an empty array.
-- **`_authToken`**: Authentication token, default is an empty string.
-- **`_ipAddress`**: IP address, default is an empty string.
-- **`_userAgent`**: Browser and OS details, default is an empty string.
-- **`_actionHistory`**: Array of previous actions taken by the user, default is an empty array.
+| Property      | Description                                                                |
+|---------------|----------------------------------------------------------------------------|
+|`user`         | User ID or username associated with the error, default is an empty string. |
+|`sessionId`    | Session ID of the user, default is an empty string.                        |
+|`roles`        | Array of roles or permissions, default is an empty array.                  |
+|`authToken`    | Authentication token, default is an empty string.                          |
+|`ipAddress`    | IP address, default is an empty string.                                    |
+|`userAgent`    | Browser and OS details, default is an empty string.                        |
+|`actionHistory`| Array of previous actions taken by the user, default is an empty array.    |
 
 ## Methods
 
