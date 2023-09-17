@@ -1,0 +1,135 @@
+## Overview
+
+The `HttpStatusEnhancer` class is designed to augment error objects with HTTP-specific metadata. This can be valuable for debugging, monitoring, and auditing HTTP-related issues within applications.
+
+## Properties
+
+- **`_httpStatusCode`**: HTTP Status Code, default is `-1`.
+- **`_url`**: URL where the error occurred, default is an empty string.
+- **`_httpMethod`**: HTTP Method used (GET, POST, etc.), default is an empty string.
+- **`_requestHeaders`**: HTTP request headers, default is an empty object.
+- **`_responseHeaders`**: HTTP response headers, default is an empty object.
+- **`_queryParams`**: Query parameters in the URL, default is an empty object.
+- **`_requestBody`**: Body of the HTTP request, default is `null`.
+- **`_responseBody`**: Body of the HTTP response, default is `null`.
+- **`_clientIp`**: Client's IP address, default is an empty string.
+- **`_latency`**: Latency in milliseconds, default is `-1`.
+
+## Methods
+
+### `setHttpStatusCode(httpStatusCode: number)`
+
+Sets the HTTP status code and validates it against known status codes.
+
+**Usage Example**:
+
+```typescript
+const httpStatus = new HttpStatusEnhancer();
+httpStatus.setHttpStatusCode(200);
+```
+
+### `setUrl(url: string)`
+
+Sets the URL where the error occurred and validates its format.
+
+**Usage Example**:
+
+```typescript
+httpStatus.setUrl("https://example.com");
+```
+
+### `setHttpMethod(httpMethod: string)`
+
+Sets the HTTP method used in the request and validates it against known methods.
+
+**Usage Example**:
+
+```typescript
+httpStatus.setHttpMethod("GET");
+```
+
+### `setRequestHeaders(headers: { [key: string]: any })`
+
+Sets the request headers.
+
+**Usage Example**:
+
+```typescript
+httpStatus.setRequestHeaders({ "Content-Type": "application/json" });
+```
+
+### `setResponseHeaders(headers: { [key: string]: any })`
+
+Sets the response headers.
+
+**Usage Example**:
+
+```typescript
+httpStatus.setResponseHeaders({ "Content-Type": "application/json" });
+```
+
+### `setQueryParams(params: { [key: string]: any })`
+
+Sets the query parameters.
+
+**Usage Example**:
+
+```typescript
+httpStatus.setQueryParams({ "page": 1, "limit": 10 });
+```
+
+### `setRequestBody(body: any)`
+
+Sets the body of the HTTP request.
+
+**Usage Example**:
+
+```typescript
+httpStatus.setRequestBody({ "key": "value" });
+```
+
+### `setResponseBody(body: any)`
+
+Sets the body of the HTTP response.
+
+**Usage Example**:
+
+```typescript
+httpStatus.setResponseBody({ "key": "value" });
+```
+
+### `setClientIp(ip: string)`
+
+Sets the client's IP address.
+
+**Usage Example**:
+
+```typescript
+httpStatus.setClientIp("192.168.0.1");
+```
+
+### `setLatency(latency: number)`
+
+Sets the latency of the request in milliseconds.
+
+**Usage Example**:
+
+```typescript
+httpStatus.setLatency(120);
+```
+
+## FAQs
+
+### How are invalid HTTP status codes handled?
+
+An error will be thrown if an invalid HTTP status code is provided.
+
+### Can I chain multiple setter methods?
+
+Yes, the methods return `this`, allowing for method chaining.
+
+### Are there any limitations on the header keys?
+
+All header keys must be valid, non-empty strings. An error will be thrown otherwise.
+
+---
