@@ -20,35 +20,24 @@ npm install error-enhanced
 
 ## Enhancers
 
-### IdentifiersEnhancer
+Por supuesto, aquí tienes las tablas separadas para "Enhancers" y "Utilities", con las dos columnas de la derecha:
 
-Enriches error objects with unique identifiers and other contextual information. [Read more](IdentifiersEnhancer)
+### Enhancers
 
-### SystemContextEnhancer
-
-Adds system-level context to error objects. [Read more](SystemContextEnhancer)
-
-### UserInfoEnhancer
-
-Includes user-related information in error objects. [Read more](UserInfoEnhancer)
-
-### HttpStatusEnhancer
-
-Incorporates HTTP request-related details to error objects. [Read more](HttpStatusEnhancer)
-
-### ErrorAnalysisEnhancer
-
-Offers a detailed analysis of error origins, like file, line, and column. [Read more](ErrorAnalysisEnhancer)
+| Enhancer                                    | Description                                                                                     |
+|:-------------------------------------------:|-------------------------------------------------------------------------------------------------|
+| [IdentifiersEnhancer](#identifiersenhancer) | Enriches error objects with unique identifiers and other contextual information.                |
+| [SystemContextEnhancer](#systemcontextenhancer) | Adds system-level context to error objects.                                                      |
+| [UserInfoEnhancer](#userinfoenhancer)       | Includes user-related information in error objects.                                              |
+| [HttpStatusEnhancer](#httpstatusenhancer)   | Incorporates HTTP request-related details to error objects.                                      |
+| [ErrorAnalysisEnhancer](#erroranalysisenhancer) | Offers a detailed analysis of error origins, like file, line, and column.                        |
 
 ## Utilities
 
-### FilterUtility
-
-Filters out unused properties from the error object. [Read more](FilterUtility)
-
-### SerializersUtility
-
-Provides methods to serialize error objects into various formats such as JSON, CSV, XML, and YAML. [Read more](SerializersUtility)
+| Utility                                     | Description                                                                                     |
+|:-------------------------------------------:|-------------------------------------------------------------------------------------------------|
+| [FilterUtility](#filterutility)             | Filters out unused properties from the error object.                                             |
+| [SerializersUtility](#serializersutility)   | Provides methods to serialize error objects into various formats such as JSON, CSV, XML, and YAML.|
 
 ## Example Usage
 
