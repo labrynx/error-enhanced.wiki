@@ -4,13 +4,15 @@ The `SystemContextEnhancer` class enriches error objects with system-level conte
 
 ## Properties
 
-- **`_environment`**: The application environment (e.g., "production," "development"). Default is 'unknown'.
-- **`_nodeVersion`**: The installed Node.js version.
-- **`_hostname`**: The system's hostname.
-- **`_cpuArch`**: The system's CPU architecture.
-- **`_osType`**: The type of the operating system.
-- **`_osRelease`**: The release version of the operating system.
-- **`_systemUptime`**: The system's uptime in seconds.
+| Property        | Description                                                                            |
+|-----------------|----------------------------------------------------------------------------------------|
+| `environment`  | The application environment (e.g., "production," "development"). Default is 'unknown'. |
+| `nodeVersion`  | The installed Node.js version.                                                         |
+| `hostname`     | The system's hostname.                                                                 |
+| `cpuArch`      | The system's CPU architecture.                                                         |
+| `osType`       | The type of the operating system.                                                      |
+| `osRelease`    | The release version of the operating system.                                           |
+| `systemUptime` | The system's uptime in seconds.                                                        |
 
 ## Methods
 
