@@ -1,3 +1,7 @@
+## File
+
+- [`http-status.enhancer.ts`](https://github.com/labrynx/error-enhanced/blob/main/src/lib/tools/enhancers/http-status.enhancer.ts)
+
 ## Overview
 
 The `HttpStatusEnhancer` class is designed to augment error objects with HTTP-specific metadata. This can be valuable for debugging, monitoring, and auditing HTTP-related issues within applications.
