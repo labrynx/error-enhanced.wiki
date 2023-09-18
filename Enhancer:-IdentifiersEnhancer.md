@@ -1,3 +1,5 @@
+*File: [`identifiers.enhancer.ts`](https://github.com/labrynx/error-enhanced/blob/main/src/lib/tools/enhancers/identifiers.enhancer.ts)*
+
 ## Overview
 
 The `IdentifiersEnhancer` class is a part of the `error-enhanced` library designed to augment error objects with unique identifiers, custom error codes, and additional metadata. This class is particularly beneficial for in-depth error analysis in large-scale applications.
