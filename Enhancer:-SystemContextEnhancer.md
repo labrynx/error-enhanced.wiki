@@ -1,3 +1,5 @@
+*File: [`system-context.enhancer.ts`](https://github.com/labrynx/error-enhanced/blob/main/src/lib/tools/enhancers/system-context.enhancer.ts)*
+
 ## Overview
 
 The `SystemContextEnhancer` class enriches error objects with system-level context information. It includes details about the operating environment, system hardware, and the Node.js runtime. This class is particularly useful for diagnosing issues that may be dependent on the system where the error occurred.
