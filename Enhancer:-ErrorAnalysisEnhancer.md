@@ -1,3 +1,7 @@
+## File
+
+- [`error-analysis.enhancer.ts`](https://github.com/labrynx/error-enhanced/blob/main/src/lib/tools/enhancers/error-analysis.enhancer.ts)
+
 ## Overview
 
 The `ErrorAnalysisEnhancer` class extends the capabilities of standard JavaScript `Error` objects by providing enriched error information. This includes details like the originating file, line number, column number, function name, and more. The class is a component of the `error-enhanced` library and is intended to facilitate more granular error tracking and debugging.
