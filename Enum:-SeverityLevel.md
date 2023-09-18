@@ -1,3 +1,5 @@
+*File: [`severity.enum.ts`](https://github.com/labrynx/error-enhanced/blob/main/src/lib/enums/severity.enum.ts)*
+
 ## Overview
 
 The `SeverityLevel` enum, part of the `error-enhanced` library, provides a standardized way to classify the impact level of errors. This allows for prioritized error handling and more effective debugging.
