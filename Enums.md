@@ -6,21 +6,12 @@ Enumerations (Enums) are a critical aspect of the Error Enhanced library. Enums 
 
 Error Enhanced provides several enums to categorize and manage errors more effectively:
 
-### Category
-
-This enum allows you to categorize errors into various types, such as network-related, database-related, validation errors, and more. Categorizing errors enables easier debugging and better error reporting.
-
-### SeverityLevel
-
-Defines the impact of an error on the system. Severity levels range from low to critical, giving you more control over how errors are managed and escalated within your application.
-
-### HttpMethods
-
-Lists the HTTP methods (`GET`, `POST`, `PATCH`, etc.) that can be associated with an error. This is particularly useful for categorizing errors in web applications and APIs.
-
-### HttpStatusCodes
-
-Provides a comprehensive list of HTTP status codes to be associated with an error. This enum covers everything from informational responses to client and server errors.
+| Enum | Description |
+|------|-------------|
+| [`Category`](https://github.com/labrynx/error-enhanced/wiki/Enum:-Category) | This enum allows you to categorize errors into various types, such as network-related, database-related, validation errors, and more. Categorizing errors enables easier debugging and better error reporting. |
+| [`SeverityLevel`](https://github.com/labrynx/error-enhanced/wiki/Enum:-SeverityLevel) | Defines the impact of an error on the system. Severity levels range from low to critical, giving you more control over how errors are managed and escalated within your application. |
+| [`HttpMethods`](https://github.com/labrynx/error-enhanced/wiki/Enum:-HttpMethods) | Lists the HTTP methods (`GET`, `POST`, `PATCH`, etc.) that can be associated with an error. This is particularly useful for categorizing errors in web applications and APIs. |
+| [`HttpStatusCodes`](https://github.com/labrynx/error-enhanced/wiki/Enum:-HttpStatusCodes) | Provides a comprehensive list of HTTP status codes to be associated with an error. This enum covers everything from informational responses to client and server errors. |
 
 ## Usage Example
 
@@ -72,14 +63,5 @@ enum CustomCategory extends Category {
 Enums in Error Enhanced offer a standardized yet flexible way to set properties like category, severity, and HTTP-related information. By utilizing enums, you can make your error handling more robust, consistent, maintainable, and extensible.
 
 For more in-depth information on each enum, you can check their individual pages.
-
----
-
-> **Next Steps**: 
->
-> To understand other core components of the Error Enhanced library, take a deep dive into:
-> - **[Enhancers](https://github.com/labrynx/error-enhanced/wiki/Enhancers)**
-> - **[Utilities](https://github.com/labrynx/error-enhanced/wiki/Utilities)**
-> - **[Interfaces](https://github.com/labrynx/error-enhanced/wiki/Interfaces)**
 
 ---
