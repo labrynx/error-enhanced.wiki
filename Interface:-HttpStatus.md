@@ -1,3 +1,5 @@
+*File: [`http-status.interface.ts`](https://github.com/labrynx/error-enhanced/blob/main/src/lib/tools/interfaces/http-status.interface.ts)*
+
 ## Introduction
 
 The `HttpStatus` interface in Error Enhanced focuses on encapsulating HTTP-specific information related to the error. This includes the HTTP status code, URL, and HTTP method, among other properties. The interface allows for a detailed understanding of the error in the context of an HTTP request/response cycle.
@@ -52,17 +54,5 @@ console.log(error.httpMethod);  // 'GET'
 ## Conclusion
 
 The `HttpStatus` interface provides a robust way to capture HTTP-specific information related to errors, making it easier to debug and log errors that occur during API calls or web requests.
-
----
-
-> **Next steps**:
-> 
-> Explore the other key interfaces like:
-> - **[Identifiers](https://github.com/labrynx/error-enhanced/wiki/Interface:-Identifiers)**
-> - **[SystemContext](https://github.com/labrynx/error-enhanced/wiki/Interface:-SystemContext)**
-> - **[UserInfo](https://github.com/labrynx/error-enhanced/wiki/Interface:-UserInfo)**
-> - **[ErrorAnalysis](https://github.com/labrynx/error-enhanced/wiki/Interface:-ErrorAnalysis)**
-> - **[Filter](https://github.com/labrynx/error-enhanced/wiki/Interface:-Filter)**
-> - **[Serializers](https://github.com/labrynx/error-enhanced/wiki/Interface:-Serializers)**
 
 ---
