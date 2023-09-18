@@ -1,3 +1,5 @@
+*File: [`filter.utility.ts`](https://github.com/labrynx/error-enhanced/blob/main/src/lib/tools/utilities/filter.utility.ts)*
+
 ## Overview
 
 The `FilterUtility` class is a utility mixin designed to filter out unused or null properties from an object, returning a new, cleaner object. This class is particularly useful for data sanitization and object property management.
