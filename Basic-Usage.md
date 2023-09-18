@@ -31,13 +31,3 @@ console.log(error.severity);  // Outputs the severity level, e.g., "HIGH"
 ```
 
 ---
-
-> **Next Steps**: 
->
->Now that you have a basic understanding, consider exploring the following areas to get more out of the Error Enhanced library:
-> - **[Enhancers](https://github.com/labrynx/error-enhanced/wiki/Enhancers)**: Familiarize yourself with the different enhancer classes that add extra functionalities and data to your error objects.
-> - **[Utilities](https://github.com/labrynx/error-enhanced/wiki/Utilities)**: Discover utility classes that offer convenience methods for routine error-handling tasks.
-> - **[Enums](https://github.com/labrynx/error-enhanced/wiki/Enums)**: Learn about the enums provided for error categorization and severity setting.
-> - **[Interfaces](https://github.com/labrynx/error-enhanced/wiki/Interfaces)**: Gain an understanding of the strongly-typed interfaces designed for enhanced error objects. Understanding these interfaces will help you leverage the library's type safety features more effectively.
-
----
