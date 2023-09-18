@@ -20,7 +20,7 @@ Error Enhanced is a TypeScript library designed to provide a unified error objec
 
 ## Quick Links
 
-- [Getting Started](https://github.com/labrynx/error-enhanced/wiki/Getting-Started)
 - [Installation](https://github.com/labrynx/error-enhanced/wiki/Installation)
+- [Basic usage](https://github.com/labrynx/error-enhanced/wiki/Basic-usage)
 
 ---
