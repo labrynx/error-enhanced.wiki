@@ -42,6 +42,52 @@
 
 **A:** We adhere to Semantic Versioning. See the [Semantic Versioning](https://github.com/labrynx/error-enhanced/wiki/Semantic-Versioning) page for more.
 
+### Q: How is the package tested?
+
+**A:** We use a combination of unit tests and end-to-end tests to ensure reliability. More details can be found in the [Testing](https://github.com/labrynx/error-enhanced/wiki/Testing) section.
+
+---
+
+### Q: Can I log errors to external services?
+
+**A:** Yes, the package is designed to be extensible, allowing integration with external logging and monitoring services.
+
+---
+
+### Q: Is it possible to extend the existing interfaces?
+
+**A:** Yes, you can extend the existing interfaces to add custom properties or methods as per your project's needs.
+
+---
+
+### Q: How do I upgrade the package?
+
+**A:** Use `npm update error-enhanced`. Make sure to check the [Semantic Versioning](https://github.com/labrynx/error-enhanced/wiki/Semantic-Versioning) page for breaking changes.
+
+---
+
+### Q: How do I report a bug or request a feature?
+
+**A:** Please open a new issue on the GitHub repository. Make sure to follow the issue template for faster resolution.
+
+---
+
+### Q: How are errors serialized for transmission over a network?
+
+**A:** The package provides a `SerializersUtility` class, which includes methods for error serialization. Check out the [Utilities](https://github.com/labrynx/error-enhanced/wiki/Utilities) section for more.
+
+---
+
+### Q: What's the performance impact?
+
+**A:** The package is optimized for minimal performance impact but it's always good to profile and test in your specific use-case.
+
+---
+
+### Q: Are there any rate limits or limitations?
+
+**A:** There are no inherent rate limits in the package itself, but always consider the limitations of any third-party services you integrate with.
+
 ---
 
 ## Enhancer-Specific Questions
@@ -137,3 +183,5 @@
 #### Q: Can I customize serialization?
 
 **A:** Yes, use the `toJSON` method with a custom replacer function.
+
+---
