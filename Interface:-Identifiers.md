@@ -1,3 +1,5 @@
+*File: [`identifiers.interface.ts`](https://github.com/labrynx/error-enhanced/blob/main/src/lib/tools/interfaces/identifiers.interface.ts)*
+
 ## Introduction
 
 The `Identifiers` interface serves as the backbone for adding identification metadata to your enhanced Error objects. It includes properties for unique identifiers, error codes, timestamps, and categories, making it easier to track, log, and categorize errors.
