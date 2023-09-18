@@ -1,3 +1,5 @@
+*File: [`serializers.interface.ts`](https://github.com/labrynx/error-enhanced/blob/main/src/lib/tools/interfaces/serializers.interface.ts)*
+
 ## Introduction
 
 The `Serializers` interface is a part of the Error Enhanced library and is designed to handle serialization of the enhanced error objects. Serialization is a crucial aspect, especially when you need to log these errors or send them across network calls. The interface provides multiple serialization formats including JSON, XML, CSV, and YAML.
@@ -43,17 +45,5 @@ console.log(yamlString);
 ## Conclusion
 
 The `Serializers` interface offers a robust and extensible way to serialize enhanced error objects into various formats. Understanding how to use these serialization methods effectively can be vital for error logging and transmission.
-
----
-
-> Next steps:
->
-> Further explore other core components like:
-> - **[Identifiers](https://github.com/labrynx/error-enhanced/wiki/Interface:-Identifiers)**
-> - **[HttpStatus](https://github.com/labrynx/error-enhanced/wiki/Interface:-HttpStatus)**
-> - **[SystemContext](https://github.com/labrynx/error-enhanced/wiki/Interface:-SystemContext)**
-> - **[UserInfo](https://github.com/labrynx/error-enhanced/wiki/Interface:-UserInfo)**
-> - **[ErrorAnalysis](https://github.com/labrynx/error-enhanced/wiki/Interface:-ErrorAnalysis)**
-> - **[Filter](https://github.com/labrynx/error-enhanced/wiki/Interface:-Filter)**
 
 ---
