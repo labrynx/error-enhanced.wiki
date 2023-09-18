@@ -57,14 +57,4 @@ const yamlString = serializer.toYAML();
 - **Storage**: Storing serialized data into files or databases.
 - **Logging**: Logging serialized data for analysis and debugging.
 
-## FAQs
-
-### What happens if serialization fails?
-
-An error will be logged, and an exception will be thrown detailing the failure reason.
-
-### Can I customize the serialization?
-
-Yes, the `toJSON` method allows you to provide a custom replacer function for more control over the serialization process.
-
 ---
