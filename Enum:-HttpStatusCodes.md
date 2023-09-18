@@ -1,3 +1,5 @@
+*File: [`http-status-codes.enum.ts`](https://github.com/labrynx/error-enhanced/blob/main/src/lib/enums/http-status-codes.enum.ts)*
+
 ## Overview
 
 The `HttpStatusCodes` enum provides a comprehensive and type-safe list of HTTP status codes. This enum categorizes HTTP status codes into different response classes, such as Informational, Success, Redirection, Client Errors, and Server Errors.
