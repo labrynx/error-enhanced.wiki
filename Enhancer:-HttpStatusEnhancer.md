@@ -1,6 +1,4 @@
-## File
-
-- [`http-status.enhancer.ts`](https://github.com/labrynx/error-enhanced/blob/main/src/lib/tools/enhancers/http-status.enhancer.ts)
+*File: [`http-status.enhancer.ts`](https://github.com/labrynx/error-enhanced/blob/main/src/lib/tools/enhancers/http-status.enhancer.ts)*
 
 ## Overview
 
