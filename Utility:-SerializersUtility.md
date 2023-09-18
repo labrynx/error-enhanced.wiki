@@ -1,3 +1,5 @@
+*File: [`serializers.utility.ts`](https://github.com/labrynx/error-enhanced/blob/main/src/lib/tools/utilities/serializers.utility.ts)*
+
 ## Overview
 
 The `SerializersUtility` class is a versatile utility designed for serializing objects into various data formats such as JSON, XML, CSV, and YAML. This class is especially useful for data interchange, storage, or logging purposes in applications.
