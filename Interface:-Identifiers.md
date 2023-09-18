@@ -57,15 +57,3 @@ console.log(error.severity);  // 'High'
 The `Identifiers` interface plays a vital role in error tracking and categorization. By understanding its properties and methods, you'll be better equipped to manage errors effectively.
 
 ---
-
-> **Next steps**:
-> 
-> Explore the other key interfaces like:
-> - **[HttpStatus](https://github.com/labrynx/error-enhanced/wiki/Interface:-HttpStatus)**
-> - **[SystemContext](https://github.com/labrynx/error-enhanced/wiki/Interface:-SystemContext)**
-> - **[UserInfo](https://github.com/labrynx/error-enhanced/wiki/Interface:-UserInfo)**
-> - **[ErrorAnalysis](https://github.com/labrynx/error-enhanced/wiki/Interface:-ErrorAnalysis)**
-> - **[Filter](https://github.com/labrynx/error-enhanced/wiki/Interface:-Filter)**
-> - **[Serializers](https://github.com/labrynx/error-enhanced/wiki/Interface:-Serializers)**
-
----
