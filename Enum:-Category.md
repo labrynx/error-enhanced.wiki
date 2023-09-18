@@ -1,3 +1,5 @@
+*File: [`category.enum.ts`](https://github.com/labrynx/error-enhanced/blob/main/src/lib/enums/category.enum.ts)*
+
 ## Overview
 
 The `Category` enum is part of the `error-enhanced` library and provides a standardized way to categorize errors into various types. This enumeration enhances error tracking and analysis by attaching a specific category to each error.
