@@ -1,3 +1,5 @@
+*File: [`error-analysis.interface.ts`](https://github.com/labrynx/error-enhanced/blob/main/src/lib/tools/interfaces/error-analysis.interface.ts)*
+
 ## Introduction
 
 The `ErrorAnalysis` interface is an integral part of the Error Enhanced library, aimed at providing in-depth analysis of the error event. This includes capturing the original error, file information, line numbers, function names, and more. The detailed data gathered through this interface can be invaluable for debugging and root cause analysis.
@@ -44,17 +46,5 @@ console.log(error.fileInfo);  // File information
 ## Conclusion
 
 The `ErrorAnalysis` interface provides a structured approach to capturing in-depth error diagnostics. It's a key component for effective error management and debugging.
-
----
-
-> Next steps:
-> 
-> Further explore other core components like:
-> - **[Identifiers](https://github.com/labrynx/error-enhanced/wiki/Interface:-Identifiers)**
-> - **[HttpStatus](https://github.com/labrynx/error-enhanced/wiki/Interface:-HttpStatus)**
-> - **[SystemContext](https://github.com/labrynx/error-enhanced/wiki/Interface:-SystemContext)**
-> - **[UserInfo](https://github.com/labrynx/error-enhanced/wiki/Interface:-UserInfo)**
-> - **[Filter](https://github.com/labrynx/error-enhanced/wiki/Interface:-Filter)**
-> - **[Serializers](https://github.com/labrynx/error-enhanced/wiki/Interface:-Serializers)**
 
 ---
