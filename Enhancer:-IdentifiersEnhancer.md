@@ -84,14 +84,4 @@ const hash = error.getHash();
 - **Audit & Logging**: This class is useful for attaching additional metadata to errors, aiding in more effective error tracking in logging systems.
 - **Error Analysis**: The extra information provided can be helpful for in-depth error analysis.
 
-## FAQs
-
-### What happens if I set an invalid error code?
-
-An error will be thrown indicating that the error code is not a valid number.
-
-### Can I use multiple instances of `IdentifiersEnhancer`?
-
-Yes, each instance of `IdentifiersEnhancer` will generate a new unique ID, allowing you to track errors individually.
-
 ---
