@@ -1,47 +1,139 @@
-## Frequently Asked Questions (FAQs)
+# Frequently Asked Questions (FAQs)
 
-Welcome to the Frequently Asked Questions section for the `Error Enhanced` package. This page is designed to answer some of the most common questions that developers may have while using or integrating the package.
+## General Questions
 
+### Q: What is the main purpose of the `Error Enhanced` package?
 
-#### Q: What is the main purpose of the `Error Enhanced` package?
-
-**A:** The `Error Enhanced` package is designed to extend the native JavaScript `Error` object, providing additional properties and methods for more comprehensive error handling and reporting.
-
----
-
-#### Q: How do I install the package?
-
-**A:** You can install the `Error Enhanced` package using npm with the following command: `npm install error-enhanced`. For more installation options, refer to the [Installation Guide](https://github.com/labrynx/error-enhanced/wiki/Installation).
+**A:** The `Error Enhanced` package extends the native JavaScript `Error` object, providing additional properties and methods for comprehensive error handling and reporting.
 
 ---
 
-#### Q: How can I contribute to the package?
+### Q: How do I install the package?
 
-**A:** Contributions are always welcome! You can start by opening an issue or submitting a pull request on the GitHub repository. Please make sure to read our [Contributing Guidelines](https://github.com/labrynx/error-enhanced/wiki/Contributing) before starting any work.
-
----
-
-#### Q: Is the package compatible with TypeScript?
-
-**A:** Yes, the package is fully compatible with TypeScript and provides strongly-typed interfaces for enhanced error objects.
+**A:** Use npm with the command: `npm install error-enhanced`. For more options, see the [Installation Guide](https://github.com/labrynx/error-enhanced/wiki/Installation).
 
 ---
 
-#### Q: Can I use custom enhancers?
+### Q: Can I contribute?
 
-**A:** Yes, the package is highly extensible and allows you to create custom enhancers. For more information, check out the [Enhancers](https://github.com/labrynx/error-enhanced/wiki/Enhancers) section.
-
----
-
-#### Q: How do I handle different error categories?
-
-**A:** The package provides an enum called `Category` that allows you to categorize errors easily. For more details, refer to the [Enums](https://github.com/labrynx/error-enhanced/wiki/Enums) section.
+**A:** Absolutely! Start by opening an issue or a pull request on GitHub. Check out our [Contributing Guidelines](https://github.com/labrynx/error-enhanced/wiki/Contributing).
 
 ---
 
-#### Q: How does the package handle versioning?
+### Q: Is it TypeScript compatible?
 
-**A:** The `Error Enhanced` package adheres to Semantic Versioning guidelines to ensure backward compatibility and easier upgrade paths. For more information, visit the [Semantic Versioning](https://github.com/labrynx/error-enhanced/wiki/Semantic-Versioning) page.
+**A:** Yes, it provides strongly-typed interfaces for enhanced error objects.
 
 ---
 
+### Q: Can I use custom enhancers?
+
+**A:** Yes, the package is extensible. See the [Enhancers](https://github.com/labrynx/error-enhanced/wiki/Enhancers) section for more.
+
+---
+
+### Q: How do I categorize errors?
+
+**A:** Use the `Category` enum. More details are in the [Enums](https://github.com/labrynx/error-enhanced/wiki/Enums) section.
+
+---
+
+### Q: What about versioning?
+
+**A:** We adhere to Semantic Versioning. See the [Semantic Versioning](https://github.com/labrynx/error-enhanced/wiki/Semantic-Versioning) page for more.
+
+---
+
+## Enhancer-Specific Questions
+
+### ErrorAnalysisEnhancer
+
+#### Q: What if no original error is set?
+
+**A:** Properties like `_fileInfo`, `_lineNumber` will have default values.
+
+#### Q: How do I get the full stack trace?
+
+**A:** Use the `fullStack` getter.
+
+---
+
+### HttpStatusEnhancer
+
+#### Q: How are invalid HTTP status codes handled?
+
+**A:** An error will be thrown for invalid codes.
+
+#### Q: Can I chain setter methods?
+
+**A:** Yes, methods return `this`, allowing chaining.
+
+#### Q: Limitations on header keys?
+
+**A:** Keys must be valid, non-empty strings.
+
+---
+
+### IdentifiersEnhancer
+
+#### Q: What if I set an invalid error code?
+
+**A:** An error will be thrown.
+
+#### Q: Can I use multiple instances?
+
+**A:** Yes, each generates a new unique ID.
+
+---
+
+### SystemContextEnhancer
+
+#### Q: What if I set an invalid environment?
+
+**A:** An error will be thrown.
+
+#### Q: Does it update system uptime?
+
+**A:** No, use `refreshSystemInfo()`.
+
+---
+
+### UserInfoEnhancer
+
+#### Q: What if I set an invalid user ID or username?
+
+**A:** An error will be thrown.
+
+#### Q: Can this be used independently?
+
+**A:** Yes, it's designed to be flexible.
+
+---
+
+## Utility-Specific Questions
+
+### FilterUtility
+
+#### Q: What is an "unused" property?
+
+**A:** If it's null, undefined, an empty string, or -1.
+
+#### Q: Are any properties always preserved?
+
+**A:** Yes, `'name'` and `'message'` are always preserved.
+
+#### Q: Does it modify the original object?
+
+**A:** No, it returns a new filtered object.
+
+---
+
+### SerializersUtility
+
+#### Q: What if serialization fails?
+
+**A:** An error is logged, and an exception is thrown.
+
+#### Q: Can I customize serialization?
+
+**A:** Yes, use the `toJSON` method with a custom replacer function.
