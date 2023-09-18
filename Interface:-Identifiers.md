@@ -56,7 +56,7 @@ The `Identifiers` interface plays a vital role in error tracking and categorizat
 
 ---
 
-> Next steps:
+> **Next steps**:
 > 
 > Explore the other key interfaces like:
 > - **[HttpStatus](https://github.com/labrynx/error-enhanced/wiki/Interface:-HttpStatus)**
