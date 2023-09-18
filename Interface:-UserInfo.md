@@ -1,3 +1,5 @@
+*File: [`user-info.interface.ts`](https://github.com/labrynx/error-enhanced/blob/main/src/lib/tools/interfaces/user-info.interface.ts)*
+
 ## Introduction
 
 The `UserInfo` interface is part of the Error Enhanced library and focuses on capturing user-specific data related to an error event. This can include session IDs, user roles, authentication tokens, and more. Having this level of user-specific detail aids in debugging and helps in resolving user-specific issues more efficiently.
@@ -50,17 +52,5 @@ console.log(error.roles);  // ['admin', 'user']
 ## Conclusion
 
 The `UserInfo` interface provides a structured way to capture user-specific details when an error occurs. This facilitates debugging and issue resolution, making it an indispensable part of your error management strategy.
-
----
-
-> Next steps:
-> 
-> You can further explore other core components like:
-> - **[Identifiers](https://github.com/labrynx/error-enhanced/wiki/Interface:-Identifiers)**
-> - **[HttpStatus](https://github.com/labrynx/error-enhanced/wiki/Interface:-HttpStatus)**
-> - **[SystemContext](https://github.com/labrynx/error-enhanced/wiki/Interface:-SystemContext)**
-> - **[ErrorAnalysis](https://github.com/labrynx/error-enhanced/wiki/Interface:-ErrorAnalysis)**
-> - **[Filter](https://github.com/labrynx/error-enhanced/wiki/Interface:-Filter)**
-> - **[Serializers](https://github.com/labrynx/error-enhanced/wiki/Interface:-Serializers)**
 
 ---
