@@ -10,25 +10,13 @@ Enhancers are classes that implement specific interfaces to extend an Error obje
 
 Here are some of the most commonly used enhancers available in Error Enhanced:
 
-### ErrorAnalysisEnhancer
-
-Analyzes the error and categorizes it based on predefined conditions, such as severity level and category.
-
-### HttpStatusEnhancer
-
-Augments the Error object with HTTP status information, such as HTTP status codes and methods.
-
-### IdentifiersEnhancer
-
-Adds unique identifiers, like a UUID, to the Error object for better tracking and debugging.
-
-### SystemContextEnhancer
-
-Provides system-related information where the error occurred, such as operating system, CPU architecture, and more.
-
-### UserInfoEnhancer
-
-Adds user information to the Error object, which can be helpful for debugging issues related to specific user actions or accounts.
+| Enhancer | Description |
+|----------|-------------|
+| [`ErrorAnalysisEnhancer`](https://github.com/labrynx/error-enhanced/wiki/Enhancer:-ErrorAnalysisEnhancer) | Analyzes the error and categorizes it based on predefined conditions, such as severity level and category. |
+| [`HttpStatusEnhancer`](https://github.com/labrynx/error-enhanced/wiki/Enhancer:-HttpStatusEnhancer) | Augments the Error object with HTTP status information, such as HTTP status codes and methods. |
+| [`IdentifiersEnhancer`](https://github.com/labrynx/error-enhanced/wiki/Enhancer:-IdentifiersEnhancer) | Adds unique identifiers, like a UUID, to the Error object for better tracking and debugging. |
+| [`SystemContextEnhancer`](https://github.com/labrynx/error-enhanced/wiki/Enhancer:-SystemContextEnhancer) | Provides system-related information where the error occurred, such as operating system, CPU architecture, and more. |
+| [`UserInfoEnhancer`](https://github.com/labrynx/error-enhanced/wiki/Enhancer:-UserInfoEnhancer) | Adds user information to the Error object, which can be helpful for debugging issues related to specific user actions or accounts. |
 
 ## Usage Example
 
@@ -61,9 +49,5 @@ error
 Enhancers play a crucial role in the Error Enhanced library, offering a modular and flexible way to manage errors. Understanding how to use them effectively will allow you to leverage the library's full potential for error handling in your applications.
 
 For more in-depth information, check out the individual pages for each enhancer.
-
----
-
-> Next, you can explore the other core components like [Utilities](https://github.com/labrynx/error-enhanced/wiki/Utilities), [Enums](https://github.com/labrynx/error-enhanced/wiki/Enums), and [Interfaces](https://github.com/labrynx/error-enhanced/wiki/Interfaces).
 
 ---
