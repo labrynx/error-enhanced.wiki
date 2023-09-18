@@ -21,6 +21,6 @@ Error Enhanced is a TypeScript library designed to provide a unified error objec
 ## Quick Links
 
 - [Installation](https://github.com/labrynx/error-enhanced/wiki/Installation)
-- [Basic usage](https://github.com/labrynx/error-enhanced/wiki/Basic-usage)
+- [Basic Usage](https://github.com/labrynx/error-enhanced/wiki/Basic-Usage)
 
 ---
