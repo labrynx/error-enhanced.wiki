@@ -122,18 +122,4 @@ Sets the latency of the request in milliseconds.
 httpStatus.setLatency(120);
 ```
 
-## FAQs
-
-### How are invalid HTTP status codes handled?
-
-An error will be thrown if an invalid HTTP status code is provided.
-
-### Can I chain multiple setter methods?
-
-Yes, the methods return `this`, allowing for method chaining.
-
-### Are there any limitations on the header keys?
-
-All header keys must be valid, non-empty strings. An error will be thrown otherwise.
-
 ---
