@@ -1,3 +1,5 @@
+*File: [`http-methods.enum.ts`](https://github.com/labrynx/error-enhanced/blob/main/src/lib/enums/http-methods.enum.ts)*
+
 ## Overview
 
 The `HttpMethods` enum provides a type-safe way to represent HTTP methods in your application. This enum is part of the `network-utils` library and offers a clear way to specify the HTTP methods being used in API requests.
