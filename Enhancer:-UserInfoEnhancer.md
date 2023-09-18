@@ -94,14 +94,4 @@ userInfo.addActionToHistory("Clicked Button");
 - **Debugging**: Having user metadata can significantly assist in debugging issues, especially those that are user-specific.
 - **Audit and Compliance**: Record user actions and roles to meet audit requirements.
 
-## FAQs
-
-### What happens if I set an invalid user ID or username?
-
-An error will be thrown, indicating that the provided user ID or username is invalid.
-
-### Can this class be used independently?
-
-Yes, the class is designed to be flexible and can be used independently or integrated into other error handling systems.
-
 ---
