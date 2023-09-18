@@ -74,14 +74,4 @@ Returns the system's uptime in seconds.
 - **Debugging**: The class is useful for debugging errors that may be system-specific.
 - **Monitoring**: Can be used in system monitoring solutions to add contextual information about the environment.
 
-## FAQs
-
-### What happens if I set an invalid environment?
-
-An error will be thrown indicating that the environment string is not valid.
-
-### Does this class automatically update system uptime?
-
-No, you'll need to call `refreshSystemInfo()` to update the system uptime.
-
 ---
