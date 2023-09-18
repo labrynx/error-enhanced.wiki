@@ -12,13 +12,13 @@ Below are the key interfaces that you can extend to create a customized error ob
 
 | Interface | Description |
 |-----------|-------------|
-| `Identifiers` | Defines properties for unique identification of errors, like `id` and `errorCode`. |
-| `HttpStatus` | Focuses on HTTP-specific information such as `statusCode` and `statusMessage`. |
-| `SystemContext` | Captures system-level information where the error occurred, like the operating system and environment variables. |
-| `UserInfo` | Contains user-specific data related to the error, useful for debugging issues related to specific users. |
-| `ErrorAnalysis` |Holds properties for categorizing the error based on its severity level, type, and other factors. |
-| `Filter` | Provides properties to filter the error data, possibly for logging or analytics purposes. |
-| `Serializers` | Defines methods for serializing the error object, useful for logging or transmitting over a network. |
+| [`Identifiers`](https://github.com/labrynx/error-enhanced/wiki/Interface:-Identifiers) | Defines properties for unique identification of errors, like `id` and `errorCode`. |
+| [`HttpStatus`](https://github.com/labrynx/error-enhanced/wiki/Interface:-HttpStatus) | Focuses on HTTP-specific information such as `statusCode` and `statusMessage`. |
+| [`SystemContext`](https://github.com/labrynx/error-enhanced/wiki/Interface:-SystemContext) | Captures system-level information where the error occurred, like the operating system and environment variables. |
+| [`UserInfo`](https://github.com/labrynx/error-enhanced/wiki/Interface:-UserInfo) | Contains user-specific data related to the error, useful for debugging issues related to specific users. |
+| [`ErrorAnalysis`](https://github.com/labrynx/error-enhanced/wiki/Interface:-ErrorAnalysis) |Holds properties for categorizing the error based on its severity level, type, and other factors. |
+| [`Filter`](https://github.com/labrynx/error-enhanced/wiki/Interface:-Filter) | Provides properties to filter the error data, possibly for logging or analytics purposes. |
+| [`Serializers`](https://github.com/labrynx/error-enhanced/wiki/Interface:-Serializers) | Defines methods for serializing the error object, useful for logging or transmitting over a network. |
 
 ## The Unified Error Type: `ErrorEnhancedType`
 
@@ -71,12 +71,3 @@ By doing so, you ensure that the `error` object will have all the properties and
 The use of interfaces and the unified `ErrorEnhancedType` make Error Enhanced a robust and type-safe library for error management. Understanding these elements will help you effectively utilize the library and develop more maintainable and consistent code.
 
 ---
-
-> Next Steps:
->
-> Explore the other core components:
->
-> - **[Enhancers](https://github.com/labrynx/error-enhanced/wiki/Enhancers)**
-> - **[Utilities](https://github.com/labrynx/error-enhanced/wiki/Utilities)**
-> - **[Enums](https://github.com/labrynx/error-enhanced/wiki/Enums)**
-
