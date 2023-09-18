@@ -10,13 +10,10 @@ In the Error Enhanced ecosystem, Utilities function as supportive components tha
 
 The Error Enhanced library brings several utility classes to the table, each addressing a specific need:
 
-### FilterUtility
-
-This utility class offers methods to sanitize error objects by filtering out sensitive or extraneous data. It comes in handy when you're logging errors or transmitting them to external monitoring services.
-
-### SerializersUtility
-
-This utility focuses on serialization and deserialization of enhanced error objects. This becomes crucial when you're storing, transmitting, or logging errors in formats like JSON.
+| Utility | Description |
+|---------|-------------|
+| [`FilterUtility`](https://github.com/labrynx/error-enhanced/wiki/Utility:-FilterUtility) | This utility class offers methods to sanitize error objects by filtering out sensitive or extraneous data. It comes in handy when you're logging errors or transmitting them to external monitoring services. |
+| [`SerializersUtility`](https://github.com/labrynx/error-enhanced/wiki/Utility:-SerializersUtility) | This utility focuses on serialization and deserialization of enhanced error objects. This becomes crucial when you're storing, transmitting, or logging errors in formats like JSON. |
 
 ## Practical Example
 
@@ -53,14 +50,5 @@ console.log(serializedErrorChained);
 Utilities are invaluable assets in the Error Enhanced library, simplifying otherwise complex operations and enabling efficient error management in your applications. 
 
 To delve further into each utility class, refer to their dedicated documentation for in-depth explanations and usage examples.
-
----
-
-> **Next Steps**: 
->
-> As you navigate through the core concepts of Error Enhanced, consider exploring:
-> - **[Enhancers](https://github.com/labrynx/error-enhanced/wiki/Enhancers)**
-> - **[Enums](https://github.com/labrynx/error-enhanced/wiki/Enums)**
-> - **[Interfaces](https://github.com/labrynx/error-enhanced/wiki/Interfaces)**
 
 ---
