@@ -1,3 +1,5 @@
+*File: [`user-info.enhancer.ts`](https://github.com/labrynx/error-enhanced/blob/main/src/lib/tools/enhancers/user-info.enhancer.ts)*
+
 ## Overview
 
 The `UserInfoEnhancer` class extends error objects with user-related metadata, providing essential context for debugging and analytics. This includes user identification, session details, roles, and other relevant information.
