@@ -47,18 +47,4 @@ Checks if the given object is a plain object and if it is empty.
 - **Data Sanitization**: Filtering out null or unused properties before saving an object to a database.
 - **Object Normalization**: Creating a consistent object structure by removing unused or irrelevant fields.
 
-## FAQs
-
-### What constitutes an "unused" property?
-
-A property is considered "unused" if it's null, undefined, an empty string, or has a value of -1.
-
-### Are any properties always preserved?
-
-Yes, properties like `'name'` and `'message'` are preserved regardless of their value, as they are defined in the `preservedProps` set.
-
-### Does this class modify the original object?
-
-No, this class returns a new object with unused properties removed, leaving the original object unchanged.
-
 ---
