@@ -56,14 +56,4 @@ A getter method that returns the original `Error` object.
 - **Error Logging**: Enhanced error details can be useful for logging systems.
 - **Error Analysis**: Facilitates in-depth error analysis by providing additional information.
 
-## FAQs
-
-### What happens if no original error is set?
-
-If no original error is set, all properties like `_fileInfo`, `_lineNumber`, etc., will retain their default values.
-
-### How do I retrieve the full stack trace?
-
-You can use the `fullStack` getter to retrieve the complete stack trace of the error.
-
 ---
