@@ -18,9 +18,4 @@ Error Enhanced is a TypeScript library designed to provide a unified error objec
 - **Enums**: Categorized and standardized enums for error handling.
 - **Interfaces**: Strongly-typed interfaces for enhanced error objects.
 
-## Quick Links
-
-- [Installation](https://github.com/labrynx/error-enhanced/wiki/Installation)
-- [Basic Usage](https://github.com/labrynx/error-enhanced/wiki/Basic-Usage)
-
 ---
