@@ -1,3 +1,5 @@
+*File: [`filter.interface.ts`](https://github.com/labrynx/error-enhanced/blob/main/src/lib/tools/interfaces/filter.interface.ts)*
+
 ## Introduction
 
 The `Filter` interface is designed to offer a streamlined way to filter out unused or irrelevant data from the error object. This is especially useful when you want to log the error or send it across a network without including unnecessary details.
@@ -29,17 +31,5 @@ error.filterUnused();
 ## Conclusion
 
 The `Filter` interface is a simple yet powerful tool for cleaning up your error objects. By making use of this feature, you can focus on the essential details that help in debugging and resolving issues more effectively.
-
----
-
-> Next steps:
-> 
-> You can further explore other core components like:
-> - **[Identifiers](https://github.com/labrynx/error-enhanced/wiki/Interface:-Identifiers)**
-> - **[HttpStatus](https://github.com/labrynx/error-enhanced/wiki/Interface:-HttpStatus)**
-> - **[SystemContext](https://github.com/labrynx/error-enhanced/wiki/Interface:-SystemContext)**
-> - **[UserInfo](https://github.com/labrynx/error-enhanced/wiki/Interface:-UserInfo)**
-> - **[ErrorAnalysis](https://github.com/labrynx/error-enhanced/wiki/Interface:-ErrorAnalysis)**
-> - **[Serializers](https://github.com/labrynx/error-enhanced/wiki/Interface:-Serializers)**
 
 ---
