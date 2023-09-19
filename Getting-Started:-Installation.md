@@ -12,7 +12,7 @@ Before you proceed with the installation, ensure you meet the following requirem
 To install the Error Enhanced package, open your terminal and run the following npm command:
 
 ```bash
-npm install error-enhanced
+npm install @labrynx/error-enhanced
 ```
 
 ### Step 2: Import into Project
@@ -20,7 +20,7 @@ npm install error-enhanced
 After installation, you can import the package into your TypeScript project like this:
 
 ```typescript
-import { ErrorEnhanced } from 'error-enhanced';
+import { ErrorEnhanced } from '@labrynx/error-enhanced';
 ```
 
 ---
