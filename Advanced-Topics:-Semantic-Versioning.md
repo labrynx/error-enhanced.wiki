@@ -1,6 +1,6 @@
 ## Introduction
 
-Welcome to the Semantic Versioning guide for the `Error Enhanced` package. This page provides an in-depth look into how versioning is managed for this package, adhering strictly to the [Semantic Versioning 2.0.0](https://semver.org/) guidelines.
+Welcome to the Semantic Versioning guide for the `error-enhanced` package. This page provides an in-depth look into how versioning is managed for this package, adhering strictly to the [Semantic Versioning 2.0.0](https://semver.org/) guidelines.
 
 ## Why Semantic Versioning?
 
