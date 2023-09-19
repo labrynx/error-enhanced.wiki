@@ -71,20 +71,19 @@ Error Enhanced leverages TypeScript to offer strongly-typed interfaces for the u
 
 ## Quick Start Guide
 
-If you're eager to integrate Error Enhanced into your project, the [Installation Guide](https://github.com/labrynx/error-enhanced/wiki/Installation) will provide you with all the steps to get started.
+If you're eager to integrate Error Enhanced into your project, the [Installation Guide](https://github.com/labrynx/error-enhanced/wiki/Getting-Started:-Installation) will provide you with all the steps to get started.
 
 ## Additional Resources
 
 For further exploration, visit the dedicated pages for each core component:
 
-- [Enhancers](https://github.com/labrynx/error-enhanced/wiki/Enhancers)
-- [Utilities](https://github.com/labrynx/error-enhanced/wiki/Utilities)
-- [Enums](https://github.com/labrynx/error-enhanced/wiki/Enums)
-- [Interfaces](https://github.com/labrynx/error-enhanced/wiki/Interfaces)
-- [Advanced Topics](https://github.com/labrynx/error-enhanced/wiki/Advanced-Topics)
+- [Enhancers](https://github.com/labrynx/error-enhanced/wiki/Core-Concepts:-Enhancers)
+- [Utilities](https://github.com/labrynx/error-enhanced/wiki/Core-Concepts:-Utilities)
+- [Enums](https://github.com/labrynx/error-enhanced/wiki/Core-Concepts:-Enums)
+- [Interfaces](https://github.com/labrynx/error-enhanced/wiki/Core-Concepts:-Interfaces)
 
 ---
 
-We invite you to explore this wiki in detail to understand the full capabilities of the Error Enhanced library. For any queries or clarifications, you may refer to our [FAQ](https://github.com/labrynx/error-enhanced/wiki/FAQ) section.
+We invite you to explore this wiki in detail to understand the full capabilities of the Error Enhanced library. For any queries or clarifications, you may refer to our [FAQ](https://github.com/labrynx/error-enhanced/wiki/Community:-FAQ) section.
 
 Thank you for choosing Error Enhanced for your error management needs.
