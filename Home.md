@@ -2,35 +2,45 @@
 
 Welcome to the official wiki for the `error-enhanced` library. This comprehensive guide is intended to serve as the central resource for developers looking to implement or understand the library's capabilities for advanced error management. Whether you're a novice trying to get started or an experienced developer looking for in-depth information, this wiki has you covered.
 
-## What is `error-enhanced?
+## What is `error-enhanced`?
 
 ![Architectural Diagram](https://github.com/labrynx/error-enhanced/assets/26366705/24acd5f3-adfb-4d8e-baaf-0f05409085ca)
 
-`error-enhanced` is a TypeScript library that revolutionizes the concept of error handling in modern web applications. Unlike the conventional JavaScript `Error` object, `error-enhanced` provides a unified error object equipped with rich features and metadata. This library addresses several challenges:
+Meet `error-enhanced`, a game-changing TypeScript library designed to make error handling in web apps a whole lot smarter and easier. Forget the limitations of the traditional JavaScript `Error` object. With `error-enhanced`, you get a single, feature-packed error object that provides a lot more details about what went wrong.
 
-### Problems We Aim to Solve
+### Challenges We're Tackling
 
-- **Fragmented Error Handling**: Conventional error handling often results in fragmented and inconsistent code structures, making it difficult to maintain or debug.
-- **Insufficient Error Context**: Standard JavaScript errors lack the metadata needed for effective debugging and error resolution.
-- **Lack of Type Safety**: JavaScript's dynamic typing can introduce errors that are hard to catch during development but cause failures in production.
+#### No More Patchwork Error Handling
+
+Normally, managing errors can make your code look like a patchwork quilt — confusing and messy. `error-enhanced` eliminates that by organizing all error information neatly into a single object. The result? Code that’s easier to read, debug, and maintain.
+
+#### Better Error Context
+
+Ever got frustrated because a JavaScript error didn't give you enough information to actually fix the problem? `error-enhanced` solves this by providing tons of extra details right in the error object itself. Now you can diagnose and fix issues much faster.
+
+#### Catch Errors Before They Catch You
+
+JavaScript's flexibility is great but can be a double-edged sword, leading to errors that only appear when it's too late. `error-enhanced` is built on TypeScript, giving you the advantage of catching type-related errors during development. This means fewer bugs and crashes when your app is live.
+
+By addressing these challenges, `error-enhanced` aims to make your life as a developer easier and your apps more robust and user-friendly.
 
 ## Why Choose `error-enhanced`?
 
-### Streamlined Error Management
+### Simplified Error Handling
 
-`error-enhanced` consolidates various error properties into a single, type-safe object. This consolidation simplifies debugging, enhances code readability, and aids in maintainability.
+With `error-enhanced`, you no longer have to juggle multiple, scattered error properties. Everything gets bundled into one easy-to-understand object. This makes finding and fixing errors a breeze and makes your code easier to read and maintain.
 
-### Modular and Extensible
+### Flexible and Customizable
 
-The library's architecture is designed with extensibility in mind. It offers a suite of built-in "enhancers" that allow developers to extend error objects with functionalities such as HTTP status codes, user-specific data, and system context. Developers can also create custom enhancers to meet specific project requirements.
+Need error-handling features that don't come out-of-the-box? No problem. `error-enhanced` comes with "enhancers" that you can use to add more data and functionalities to your error objects. For example, you can add HTTP status codes or user-specific information. And if that's not enough, you can also create your own custom enhancers to tailor the library to your project's specific needs.
 
-### Strong Type Safety with TypeScript
+### Stronger Safety with TypeScript
 
-`error-enhanced` is built on TypeScript, providing the benefits of static type checking. This feature reduces the likelihood of runtime errors and aids in producing robust, high-quality code.
+Type safety is crucial for avoiding surprise errors when your application is up and running. Since `error-enhanced` is built on TypeScript, you get the advantage of checking data types during development, thus minimizing runtime errors.
 
-### In-depth Metadata for Enhanced Debugging
+### Detailed Metadata for Enhanced Debugging
 
-`error-enhanced` allows the attachment of a rich set of metadata to error objects, making error logs more insightful and aiding in quicker resolution of issues.
+Ever wished you could know more about an error that popped up in your logs? With `error-enhanced`, you can add a ton of extra information to each error object. This makes your error logs much more useful and helps you troubleshoot issues more quickly.
 
 ## Core Features
 
