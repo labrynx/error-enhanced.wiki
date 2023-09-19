@@ -2,26 +2,20 @@
 
 ## Introduction
 
-The `ErrorAnalysis` interface is an integral part of the Error Enhanced library, aimed at providing in-depth analysis of the error event. This includes capturing the original error, file information, line numbers, function names, and more. The detailed data gathered through this interface can be invaluable for debugging and root cause analysis.
+The `ErrorAnalysis` interface is a key component of the Error Enhanced library. It aims to provide in-depth error analysis, capturing the original error, stack frames, and more. The detailed data gathered through this interface can be highly beneficial for debugging and root cause analysis.
 
 ## Properties
 
-| Property        | Type          | Description                                                                                               |
-|-----------------|---------------|-----------------------------------------------------------------------------------------------------------|
-| `originalError` | `Error \| null` | A read-only property representing the original error object, if available.                                 |
-| `fileInfo`      | `string`      | A read-only property indicating the file where the error originated.                                       |
-| `lineNumber`    | `number`      | A read-only property indicating the line number where the error occurred.                                  |
-| `columnNumber`  | `number`      | A read-only property indicating the column number where the error occurred.                                |
-| `functionName`  | `string`      | A read-only property describing the function where the error was thrown.                                   |
-| `typeName`      | `string`      | A read-only property describing the type that the error belongs to.                                        |
-| `methodName`    | `string`      | A read-only property describing the method where the error occurred.                                       |
-| `fullStack`     | `string[]`    | A read-only array containing the full stack trace of the error.                                            |
+| Property        | Type              | Description                                                                                           |
+|-----------------|-------------------|-------------------------------------------------------------------------------------------------------|
+| `originalError` | `Error \| null`   | A read-only property representing the original error object, if available.                             |
+| `parsedStack`   | `Array<StackFrame>`| A read-only array containing the parsed stack frames from the original error.                          |
 
 ## Methods
 
-| Method                           | Return Type | Description                                                           |
-|----------------------------------|-------------|-----------------------------------------------------------------------|
-| `setOriginalError(originalError: Error)` | `this`   | Sets the original error object. Allows for method chaining.            |
+| Method                              | Return Type  | Description                                                                                          |
+|-------------------------------------|--------------|------------------------------------------------------------------------------------------------------|
+| `setOriginalError(originalError: Error)` | `this`    | Sets the original error object and triggers the extraction of the stack frames. Allows for method chaining. |
 
 ## Example Usage
 
@@ -35,16 +29,16 @@ error.setOriginalError(new Error('Something went wrong'));
 
 // Accessing properties
 console.log(error.originalError);  // Original Error object
-console.log(error.fileInfo);  // File information
+console.log(error.parsedStack);  // Parsed stack frames
 ```
 
 ## Best Practices
 
-- Use `setOriginalError` to set the original error object for better root cause analysis.
-- Inspect properties like `fileInfo`, `lineNumber`, and `fullStack` for a comprehensive understanding of the error event.
+- Use `setOriginalError` to set the original error object, which also populates `parsedStack` for better root cause analysis.
+- Inspect properties like `originalError` and `parsedStack` for a comprehensive understanding of the error event.
 
 ## Conclusion
 
-The `ErrorAnalysis` interface provides a structured approach to capturing in-depth error diagnostics. It's a key component for effective error management and debugging.
+The `ErrorAnalysis` interface offers a structured approach to capture in-depth error diagnostics. It is an essential component for effective error management and debugging.
 
 ---
