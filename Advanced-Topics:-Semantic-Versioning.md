@@ -16,7 +16,7 @@ A semantic version number is composed of three fields: `MAJOR.MINOR.PATCH`, each
 
 ## Automated Versioning
 
-The `Error Enhanced` package uses automated versioning by integrating with tools like `semantic-release`. It analyzes commit messages to automatically bump version numbers and generate changelogs. Check out the [repository's semantic-release configuration](https://github.com/labrynx/error-enhanced/blob/main/.releaserc.json) for more details.
+The `error-enhanced` package uses automated versioning by integrating with tools like `semantic-release`. It analyzes commit messages to automatically bump version numbers and generate changelogs. Check out the [repository's semantic-release configuration](https://github.com/labrynx/error-enhanced/blob/main/.releaserc.json) for more details.
 
 ## Custom Release Rules
 
