@@ -51,8 +51,8 @@
 ---
 
 ### **Advanced Topics**
-  - [Semantic Versioning](https://github.com/labrynx/error-enhanced/wiki/Advaced-Topics:-Semantic-Versioning)
-  - [Testing](https://github.com/labrynx/error-enhanced/wiki/Advaced-Topics:-Testing)
+  - [Semantic Versioning](https://github.com/labrynx/error-enhanced/wiki/Advanced-Topics:-Semantic-Versioning)
+  - [Testing](https://github.com/labrynx/error-enhanced/wiki/Advanced-Topics:-Testing)
 
 ---
 
