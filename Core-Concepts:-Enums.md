@@ -8,10 +8,10 @@ Error Enhanced provides several enums to categorize and manage errors more effec
 
 | Enum | Description |
 |------|-------------|
-| [`Category`](https://github.com/labrynx/error-enhanced/wiki/Enum:-Category) | This enum allows you to categorize errors into various types, such as network-related, database-related, validation errors, and more. Categorizing errors enables easier debugging and better error reporting. |
-| [`SeverityLevel`](https://github.com/labrynx/error-enhanced/wiki/Enum:-SeverityLevel) | Defines the impact of an error on the system. Severity levels range from low to critical, giving you more control over how errors are managed and escalated within your application. |
-| [`HttpMethods`](https://github.com/labrynx/error-enhanced/wiki/Enum:-HttpMethods) | Lists the HTTP methods (`GET`, `POST`, `PATCH`, etc.) that can be associated with an error. This is particularly useful for categorizing errors in web applications and APIs. |
-| [`HttpStatusCodes`](https://github.com/labrynx/error-enhanced/wiki/Enum:-HttpStatusCodes) | Provides a comprehensive list of HTTP status codes to be associated with an error. This enum covers everything from informational responses to client and server errors. |
+| [`Category`](https://github.com/labrynx/error-enhanced/wiki/Enums:-Category) | This enum allows you to categorize errors into various types, such as network-related, database-related, validation errors, and more. Categorizing errors enables easier debugging and better error reporting. |
+| [`SeverityLevel`](https://github.com/labrynx/error-enhanced/wiki/Enums:-SeverityLevel) | Defines the impact of an error on the system. Severity levels range from low to critical, giving you more control over how errors are managed and escalated within your application. |
+| [`HttpMethods`](https://github.com/labrynx/error-enhanced/wiki/Enums:-HttpMethods) | Lists the HTTP methods (`GET`, `POST`, `PATCH`, etc.) that can be associated with an error. This is particularly useful for categorizing errors in web applications and APIs. |
+| [`HttpStatusCodes`](https://github.com/labrynx/error-enhanced/wiki/Enums:-HttpStatusCodes) | Provides a comprehensive list of HTTP status codes to be associated with an error. This enum covers everything from informational responses to client and server errors. |
 
 ## Usage Example
 
