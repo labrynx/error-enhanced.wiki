@@ -2,15 +2,15 @@
 
 ## General Questions
 
-### Q: What is the main purpose of the `Error Enhanced` package?
+### Q: What is the main purpose of the `error-enhanced` package?
 
-**A:** The `Error Enhanced` package extends the native JavaScript `Error` object, providing additional properties and methods for comprehensive error handling and reporting.
+**A:** The `error-enhanced` package extends the native JavaScript `Error` object, providing additional properties and methods for comprehensive error handling and reporting.
 
 ---
 
 ### Q: How do I install the package?
 
-**A:** Use npm with the command: `npm install error-enhanced`. For more options, see the [Installation Guide](https://github.com/labrynx/error-enhanced/wiki/Installation).
+**A:** Use npm with the command: `npm install @labrynx/error-enhanced`. For more options, see the [Installation Guide](https://github.com/labrynx/error-enhanced/wiki/Installation).
 
 ---
 
@@ -62,7 +62,7 @@
 
 ### Q: How do I upgrade the package?
 
-**A:** Use `npm update error-enhanced`. Make sure to check the [Semantic Versioning](https://github.com/labrynx/error-enhanced/wiki/Semantic-Versioning) page for breaking changes.
+**A:** Use `npm update @labrynx/error-enhanced`. Make sure to check the [Semantic Versioning](https://github.com/labrynx/error-enhanced/wiki/Semantic-Versioning) page for breaking changes.
 
 ---
 
