@@ -10,74 +10,68 @@ Meet `error-enhanced`, a game-changing TypeScript library designed to make error
 
 ### Challenges We're Tackling
 
-#### No More Patchwork Error Handling
-
+<details>
+<summary>No More Patchwork Error Handling</summary>
 Normally, managing errors can make your code look like a patchwork quilt — confusing and messy. `error-enhanced` eliminates that by organizing all error information neatly into a single object. The result? Code that’s easier to read, debug, and maintain.
+</details>
 
-#### Better Error Context
-
+<details>
+<summary>Better Error Context</summary>
 Ever got frustrated because a JavaScript error didn't give you enough information to actually fix the problem? `error-enhanced` solves this by providing tons of extra details right in the error object itself. Now you can diagnose and fix issues much faster.
+</details>
 
-#### Catch Errors Before They Catch You
-
+<details>
+<summary>Catch Errors Before They Catch You</summary>
 JavaScript's flexibility is great but can be a double-edged sword, leading to errors that only appear when it's too late. `error-enhanced` is built on TypeScript, giving you the advantage of catching type-related errors during development. This means fewer bugs and crashes when your app is live.
+</details>
+
 
 By addressing these challenges, `error-enhanced` aims to make your life as a developer easier and your apps more robust and user-friendly.
 
 ## Why Choose `error-enhanced`?
 
-### Simplified Error Handling
-
+<details>
+<summary>Simplified Error Handling</summary>
 With `error-enhanced`, you no longer have to juggle multiple, scattered error properties. Everything gets bundled into one easy-to-understand object. This makes finding and fixing errors a breeze and makes your code easier to read and maintain.
+</details>
 
-### Flexible and Customizable
-
+<details>
+<summary>Flexible and Customizable</summary>
 Need error-handling features that don't come out-of-the-box? No problem. `error-enhanced` comes with "enhancers" that you can use to add more data and functionalities to your error objects. For example, you can add HTTP status codes or user-specific information. And if that's not enough, you can also create your own custom enhancers to tailor the library to your project's specific needs.
+</details>
 
-### Stronger Safety with TypeScript
-
+<details>
+<summary>Stronger Safety with TypeScript</summary>
 Type safety is crucial for avoiding surprise errors when your application is up and running. Since `error-enhanced` is built on TypeScript, you get the advantage of checking data types during development, thus minimizing runtime errors.
+</details>
 
-### Detailed Metadata for Enhanced Debugging
-
+<details>
+<summary>Detailed Metadata for Enhanced Debugging</summary>
 Ever wished you could know more about an error that popped up in your logs? With `error-enhanced`, you can add a ton of extra information to each error object. This makes your error logs much more useful and helps you troubleshoot issues more quickly.
+</details>
+
 
 ## Core Features
 
-### Unification of Error Objects
-
-![Error Object Structure](https://github.com/labrynx/error-enhanced/assets/26366705/ccbeb244-7e06-417e-a929-90ef5fecab55)
-
+<details>
+<summary>Unification of Error Objects</summary>
 The library introduces a unified error object that serves as a single point of reference for all error-related information. This feature is particularly useful for large codebases and microservices architectures where error handling can become convoluted.
+</details>
 
-### Use of Enhancers for Dynamic Error Enrichment
-
-![Enhancers Workflow](https://github.com/labrynx/error-enhanced/assets/26366705/e8fe1da7-6f91-411c-8655-231ba2cf9c01)
-
+<details>
+<summary>Use of Enhancers for Dynamic Error Enrichment</summary>
 Enhancers are modular components that attach additional metadata to the base error object. These can range from HTTP information to user activity data, providing a fuller context for each error instance.
+</details>
 
-### Enum-based Error Categorization
-
+<details>
+<summary>Enum-based Error Categorization</summary>
 The library offers predefined enums for consistent error categorization. These enums standardize the way errors are classified across different parts of an application, simplifying error handling routines.
+</details>
 
-| Category  | Description                                                    |
-|----------------|----------------------------------------------------------------|
-| ... |
-| NETWORK        | Errors related to network issues, like timeouts or disconnects. |
-| IO             | Errors related to Input/Output operations.                     |
-| DATABASE       | Errors related to database operations, like queries or updates. |
-| ... |
-
-| SeverityLevel | Description                                                          |
-|--------------------|----------------------------------------------------------------------|
-| LOW                | Indicates a low-impact error that generally doesn't affect the system's functionality. |
-| MEDIUM             | Indicates a moderate-impact error that may affect some minor functionalities. |
-| HIGH               | Indicates a high-impact error that affects critical functionalities but doesn't halt the entire system. |
-| CRITICAL           | Indicates a critical-impact error that demands immediate attention, potentially causing system outage. |
-
-### Strongly Typed Interfaces
-
+<details>
+<summary>Strongly Typed Interfaces</summary>
 `error-enhanced` leverages TypeScript to offer strongly-typed interfaces for the unified error object. These interfaces define the shape of the enhanced error, offering better compile-time checks and improved developer experience through IntelliSense support in IDEs.
+</details>
 
 ## Quick Start Guide
 
