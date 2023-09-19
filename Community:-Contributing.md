@@ -1,6 +1,6 @@
 ## Welcome
 
-Thank you for your interest in contributing to the `Error Enhanced` project! Your efforts help maintain a high-quality, consistent, and robust codebase. This wiki page is designed to guide you through the contribution process, from setting up your development environment to submitting a pull request.
+Thank you for your interest in contributing to the `error-enhanced` project! Your efforts help maintain a high-quality, consistent, and robust codebase. This wiki page is designed to guide you through the contribution process, from setting up your development environment to submitting a pull request.
 
 ## Importance of Contributing
 
@@ -36,7 +36,7 @@ Here's a step-by-step guide to contributing:
 
 ## Coding Standards
 
-- **File Naming**: Use `kebab-case` and `.ts` extensions (e.g., `error-analysis.ts`).
+- **File Naming**: Use `kebab-case` and `.ts` extensions (e.g., `error-analysis.enhancer.ts`).
 - **Code Organization**: Segment imports by type and ensure each Enum, Interface, and Class has its own file.
 - **Documentation**: Use JSDoc comments for comprehensive code documentation.
 - **Naming**: Follow the casing conventions for variables, methods, and classes.
@@ -48,8 +48,8 @@ By strictly following these guidelines, we can uphold a high standard of code qu
 
 ---
 
-> For more information, refer to the [CONTRIBUTING.md](https://github.com/labrynx/error-enhanced/blob/main/docs/CONTRIBUTING.md) file in the repository.
+> For more information, refer to the [CONTRIBUTING.md](https://[raw.githubusercontent.com/labrynx/error-enhanced/main/docs/CONTRIBUTING.md](https://raw.githubusercontent.com/labrynx/error-enhanced/main/docs/CONTRIBUTING.md)) file in the repository.
 > 
-> Thank you for your valuable contributions to the `Error Enhanced` project!
+> Thank you for your valuable contributions to the `error-enhanced` project!
 
 ---
