@@ -18,6 +18,7 @@
 ---
 
 ### **Enhancers**
+  - [ApplicationStateEnhancer](https://github.com/labrynx/error-enhanced/wiki/Enhancers:-ApplicationStateEnhancer)
   - [ErrorAnalysisEnhancer](https://github.com/labrynx/error-enhanced/wiki/Enhancers:-ErrorAnalysisEnhancer)
   - [HttpStatusEnhancer](https://github.com/labrynx/error-enhanced/wiki/Enhancers:-HttpStatusEnhancer)
   - [IdentifiersEnhancer](https://github.com/labrynx/error-enhanced/wiki/Enhancers:-IdentifiersEnhancer)
@@ -34,6 +35,7 @@
 
 ### **Enums**
   - [Category](https://github.com/labrynx/error-enhanced/wiki/Enums:-Category)
+  - [Environment](https://github.com/labrynx/error-enhanced/wiki/Enums:-Environment)
   - [SeverityLevel](https://github.com/labrynx/error-enhanced/wiki/Enums:-SeverityLevel)
   - [HttpMethods](https://github.com/labrynx/error-enhanced/wiki/Enums:-HttpMethods)
   - [HttpStatusCodes](https://github.com/labrynx/error-enhanced/wiki/Enums:-HttpStatusCodes)
@@ -41,13 +43,14 @@
 ---
 
 ### **Interfaces**
-  - [Identifiers](https://github.com/labrynx/error-enhanced/wiki/Interfaces:-Identifiers)
-  - [HttpStatus](https://github.com/labrynx/error-enhanced/wiki/Interfaces:-HttpStatus)
-  - [SystemContext](https://github.com/labrynx/error-enhanced/wiki/Interfaces:-SystemContext)
-  - [UserInfo](https://github.com/labrynx/error-enhanced/wiki/Interfaces:-UserInfo)
+  - [ApplicationState](https://github.com/labrynx/error-enhanced/wiki/Interfaces:-ApplicationState)
   - [ErrorAnalysis](https://github.com/labrynx/error-enhanced/wiki/Interfaces:-ErrorAnalysis)
   - [Filter](https://github.com/labrynx/error-enhanced/wiki/Interfaces:-Filter)
+  - [HttpStatus](https://github.com/labrynx/error-enhanced/wiki/Interfaces:-HttpStatus)
+  - [Identifiers](https://github.com/labrynx/error-enhanced/wiki/Interfaces:-Identifiers)
   - [Serializers](https://github.com/labrynx/error-enhanced/wiki/Interfaces:-Serializers)
+  - [SystemContext](https://github.com/labrynx/error-enhanced/wiki/Interfaces:-SystemContext)
+  - [UserInfo](https://github.com/labrynx/error-enhanced/wiki/Interfaces:-UserInfo)
 
 ---
 
