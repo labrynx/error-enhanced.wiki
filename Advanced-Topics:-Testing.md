@@ -1,6 +1,6 @@
 ## Introduction
 
-Welcome to the Testing guide for the `error-enhanced` package. Effective testing is an integral part of maintaining code quality and ensuring the functionality of your enhancements or bug fixes. This guide will walk you through our testing methodology, tools, and best practices to help you get started with writing and running tests for `error-enhanced`.
+Effective testing is an integral part of maintaining code quality and ensuring the functionality of your enhancements or bug fixes. This guide will walk you through our testing methodology, tools, and best practices to help you get started with writing and running tests for `error-enhanced`.
 
 ## Testing Framework
 
