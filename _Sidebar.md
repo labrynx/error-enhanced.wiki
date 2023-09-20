@@ -9,6 +9,7 @@
 ---
 
 ### **Core Concepts**
+  - [Core](https://github.com/labrynx/error-enhanced/wiki/Core:-ErrorEnhanced)
   - [Enhancers](https://github.com/labrynx/error-enhanced/wiki/Core-Concepts:-Enhancers)
   - [Utilities](https://github.com/labrynx/error-enhanced/wiki/Core-Concepts:-Utilities)
   - [Enums](https://github.com/labrynx/error-enhanced/wiki/Core-Concepts:-Enums)
