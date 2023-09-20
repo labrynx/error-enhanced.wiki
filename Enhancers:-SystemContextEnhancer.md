@@ -8,8 +8,6 @@ The `SystemContextEnhancer` class enriches error objects with system-level conte
 
 | Property        | Description                                                                            |
 |-----------------|----------------------------------------------------------------------------------------|
-| `environment`  | The application environment (e.g., "production," "development"). Default is 'unknown'. |
-| `nodeVersion`  | The installed Node.js version.                                                         |
 | `hostname`     | The system's hostname.                                                                 |
 | `cpuArch`      | The system's CPU architecture.                                                         |
 | `osType`       | The type of the operating system.                                                      |
@@ -17,17 +15,6 @@ The `SystemContextEnhancer` class enriches error objects with system-level conte
 | `systemUptime` | The system's uptime in seconds.                                                        |
 
 ## Methods
-
-### `setEnvironment(environment: string)`
-
-Sets the application environment. Validates if it's a valid string.
-
-**Usage Example**:
-
-```typescript
-const systemContext = new SystemContextEnhancer();
-systemContext.setEnvironment('production');
-```
 
 ### `refreshSystemInfo()`
 
@@ -40,14 +27,6 @@ systemContext.refreshSystemInfo();
 ```
 
 ## Getters
-
-### `environment`
-
-Returns the current application environment.
-
-### `nodeVersion`
-
-Returns the installed Node.js version.
 
 ### `hostname`
 
