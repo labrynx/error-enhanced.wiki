@@ -1,11 +1,11 @@
 ### [Home](https://github.com/labrynx/error-enhanced/wiki)
 
 ---
-
-### **Getting Started**
+<details>
+<summary>Getting Started</summary>
   - [Installation](https://github.com/labrynx/error-enhanced/wiki/Getting-Started:-Installation)
   - [Basic Usage](https://github.com/labrynx/error-enhanced/wiki/Getting-Started:-Basic-Usage)
-
+</details>
 ---
 
 ### **Core Concepts**
