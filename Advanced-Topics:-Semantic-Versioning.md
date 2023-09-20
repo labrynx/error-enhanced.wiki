@@ -1,7 +1,3 @@
-## Introduction
-
-Welcome to the Semantic Versioning guide for the `error-enhanced` package. This page provides an in-depth look into how versioning is managed for this package, adhering strictly to the [Semantic Versioning 2.0.0](https://semver.org/) guidelines.
-
 ## Why Semantic Versioning?
 
 Semantic Versioning (SemVer) provides a universal versioning standard that makes it clear when and how breaking changes are introduced, new features are added, or bug fixes occur. This enables developers to understand the effects of updating a package version quickly.
