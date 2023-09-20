@@ -1,4 +1,4 @@
-## Introduction
+## Overview
 
 In `error-enhanced`, Enhancers are modular components designed to extend the functionality of a basic Error object. They enrich the Error object with additional properties, methods, and functionalities, making it easier to manage and categorize errors in your application.
 
@@ -8,7 +8,7 @@ Enhancers are classes that implement specific interfaces to extend an Error obje
 
 ## Types of Enhancers
 
-Here are some of the most commonly used enhancers available in `error-enhanced`:
+These are the available enhancers in `error-enhanced`:
 
 | Enhancer | Description |
 |----------|-------------|
