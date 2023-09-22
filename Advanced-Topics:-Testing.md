@@ -47,7 +47,7 @@ Integration tests aim to test the interaction between multiple components. These
 Example:
 
 ```typescript
-import { ErrorEnhanced, IdentifiersEnhancer, SeverityLevel } from '@labrynx/error-enhanced';
+import { ErrorEnhanced, IdentifiersEnhancer, Severity } from '@labrynx/error-enhanced';
 
 describe('Integration Test', () => {
   it('should correctly set and retrieve enhanced properties', () => {
@@ -55,11 +55,11 @@ describe('Integration Test', () => {
       new IdentifiersEnhancer()
     ]);
 
-    error.setErrorCode(404).setSeverity(SeverityLevel.HIGH);
+    error.setErrorCode(404).setSeverity(Severity.HIGH);
 
     expect(error.id).toBeDefined();
     expect(error.errorCode).toBe(404);
-    expect(error.severity).toBe(SeverityLevel.HIGH);
+    expect(error.severity).toBe(Severity.HIGH);
   });
 });
 ```

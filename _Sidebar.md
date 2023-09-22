@@ -37,7 +37,7 @@
 ### **Enums**
   - [Category](https://github.com/labrynx/error-enhanced/wiki/Enums:-Category)
   - [Environment](https://github.com/labrynx/error-enhanced/wiki/Enums:-Environment)
-  - [SeverityLevel](https://github.com/labrynx/error-enhanced/wiki/Enums:-SeverityLevel)
+  - [Severity](https://github.com/labrynx/error-enhanced/wiki/Enums:-Severity)
   - [HttpMethods](https://github.com/labrynx/error-enhanced/wiki/Enums:-HttpMethods)
   - [HttpStatusCodes](https://github.com/labrynx/error-enhanced/wiki/Enums:-HttpStatusCodes)
 
